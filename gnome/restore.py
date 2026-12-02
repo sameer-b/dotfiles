@@ -443,6 +443,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--check', action='store_true',
                         help='verify checksums and archive members only')
+    parser.add_argument('--root', type=Path, default=ROOT,
+                        help='snapshot directory to verify (default: this directory)')
     parser.add_argument('--plan', action='store_true',
                         help='show what an installation would change')
     parser.add_argument('--prepare', type=Path,
@@ -454,7 +456,7 @@ def main():
     parser.add_argument('--skip-monitors', action='store_true')
     args = parser.parse_args()
 
-    manifest = verify_snapshot(ROOT)
+    manifest = verify_snapshot(args.root)
     if args.verify_installed:
         verify_installed(args.verify_installed)
         return

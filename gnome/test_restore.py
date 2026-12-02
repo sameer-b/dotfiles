@@ -4,10 +4,11 @@ import difflib
 import json
 import os
 from pathlib import Path
+import shutil
 import subprocess
 import tempfile
 
-from snapshot import parse_dconf_dump
+from snapshot import parse_dconf_dump, verify_snapshot
 
 ROOT = Path(__file__).resolve().parent
 VOLATILE_LIVE_KEYS = {('org/gnome/shell/extensions/arcmenu', 'recently-installed-apps')}
@@ -193,6 +194,54 @@ printf 'PASS: dry run made no changes\n'
 '''
 
 
+VERSION_GUARD_SCRIPT = r'''
+set -euo pipefail
+mkdir -p "$HOME/fake-bin"
+cat > "$HOME/fake-bin/gnome-shell" <<'SH'
+#!/bin/sh
+echo 'GNOME Shell 99.0'
+SH
+chmod +x "$HOME/fake-bin/gnome-shell"
+before="$(dconf dump /)"
+if PATH="$HOME/fake-bin:$PATH" "$GNOME_TEST_ROOT/install.sh" --no-packages > "$HOME/version.log" 2>&1; then
+  echo 'unsupported GNOME version was accepted' >&2
+  exit 1
+fi
+grep -q 'Snapshot requires GNOME 51' "$HOME/version.log"
+[ "$(dconf dump /)" = "$before" ]
+[ "$(find "$HOME" -maxdepth 1 -name '.dotfiles-backup-*' -type d | wc -l)" -eq 0 ]
+printf 'PASS: unsupported GNOME version rejected before changes\n'
+'''
+
+
+FAILED_INSTALL_SCRIPT = r'''
+set -euo pipefail
+mkdir -p "$HOME/.config/gtk-3.0" "$HOME/.run" "$HOME/fake-bin"
+chmod 700 "$HOME/.run"
+printf 'original config\n' > "$HOME/.config/gtk-3.0/settings.ini"
+dconf write /org/gnome/desktop/interface/gtk-theme "'pre-failure-theme'"
+real_dconf="$(command -v dconf)"
+cat > "$HOME/fake-bin/dconf" <<SH
+#!/bin/bash
+if [ "\$1" = load ] && [ "\$2" = / ] && [ ! -e "$HOME/.run/fail-once" ]; then
+  touch "$HOME/.run/fail-once"
+  exit 73
+fi
+exec "$real_dconf" "\$@"
+SH
+chmod +x "$HOME/fake-bin/dconf"
+if PATH="$HOME/fake-bin:$PATH" "$GNOME_TEST_ROOT/install.sh" --no-packages > "$HOME/failure.log" 2>&1; then
+  echo 'injected installation failure was ignored' >&2
+  exit 1
+fi
+grep -q 'attempting rollback' "$HOME/failure.log"
+[ "$(cat "$HOME/.config/gtk-3.0/settings.ini")" = 'original config' ]
+[ "$(dconf read /org/gnome/desktop/interface/gtk-theme)" = "'pre-failure-theme'" ]
+[ -z "$(find "$HOME/.local/share/themes" -maxdepth 1 -name '.gnome-restore-*' -type d 2>/dev/null)" ]
+printf 'PASS: failed installation rolled back files and settings\n'
+'''
+
+
 def live_dconf_state():
     parsed = parse_dconf_dump(
         subprocess.check_output(['dconf', 'dump', '/'], text=True), '')
@@ -266,6 +315,28 @@ def main():
     }
     assert not package_names & optional_names
 
+    with tempfile.TemporaryDirectory(prefix='gnome-corrupt-test-') as temporary:
+        snapshot = Path(temporary) / 'snapshot'
+        snapshot.mkdir()
+        for name in ('manifest.json', 'settings.dconf', 'packages.txt',
+                     'optional-packages.txt', 'flatpaks.txt', 'SHA256SUMS',
+                     'INVENTORY.md'):
+            shutil.copy2(ROOT / name, snapshot / name)
+        shutil.copytree(ROOT / 'assets', snapshot / 'assets')
+        destination = Path(temporary) / 'destination'
+        destination.mkdir()
+        marker = destination / 'existing-config'
+        marker.write_text('leave untouched')
+        archive = snapshot / 'assets' / manifest['archives'][0]
+        with archive.open('ab') as output:
+            output.write(b'corruption')
+        result = subprocess.run(
+            [ROOT / 'restore.py', '--check', '--root', snapshot],
+            text=True, capture_output=True)
+        assert result.returncode != 0 and 'Checksum mismatch' in result.stderr
+        assert marker.read_text() == 'leave untouched'
+        print('PASS: corrupted snapshot rejected before destination changes')
+
     with tempfile.TemporaryDirectory(prefix='gnome-full-test-') as temporary:
         run_session(Path(temporary) / 'different user', FULL_SCRIPT, ROOT)
     with tempfile.TemporaryDirectory(prefix='gnome-appearance-test-') as temporary:
@@ -276,6 +347,23 @@ def main():
         run_session(Path(temporary) / 'different user', SETTINGS_SCRIPT, ROOT)
     with tempfile.TemporaryDirectory(prefix='gnome-dry-run-test-') as temporary:
         run_session(Path(temporary) / 'different user', DRY_RUN_SCRIPT, ROOT)
+    with tempfile.TemporaryDirectory(prefix='gnome-version-test-') as temporary:
+        run_session(Path(temporary) / 'different user', VERSION_GUARD_SCRIPT, ROOT)
+    with tempfile.TemporaryDirectory(prefix='gnome-failure-test-') as temporary:
+        run_session(Path(temporary) / 'different user', FAILED_INSTALL_SCRIPT, ROOT)
+
+    with tempfile.TemporaryDirectory(prefix='gnome-capture-repeat-test-') as temporary:
+        snapshot = Path(temporary) / 'snapshot'
+        snapshot.mkdir()
+        for _ in range(2):
+            subprocess.run([ROOT / 'capture.py', '--root', snapshot], check=True)
+            verify_snapshot(snapshot)
+        capture_manifest = json.loads((snapshot / 'manifest.json').read_text())
+        for archive_name in capture_manifest['archives']:
+            archive = snapshot / 'assets' / archive_name
+            assert '.gnome-restore-' not in archive_name
+            assert '.dotfiles-backup-' not in archive_name
+        print('PASS: repeat capture replaces its snapshot without old payloads or backups')
 
     after = live_dconf_state()
     if before != after:

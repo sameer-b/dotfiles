@@ -516,4 +516,5 @@ Optional (installed with `--with-apps`):
 - Extension updates may replace generated schema-default overrides; rerun the installer after updating extensions.
 - Relocatable GSettings schemas cannot have per-instance schema defaults; their values are preserved in dconf only.
 - Flatpak sandbox access is validated from host-visible paths only when a real Flatpak sandbox test is unavailable.
+- The restored appearance and extensions have not been validated in a fresh GNOME graphical session or disposable VM; automated tests cover isolated restore logic and settings only.
 - Symlinks pointing outside the home directory are not bundled; service enablement links may need recreation.

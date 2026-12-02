@@ -120,6 +120,8 @@ The integration test uses disposable home directories with spaces in their names
 ./gnome/test_restore.py
 ```
 
+The test suite also checks corrupted archive rejection, incompatible GNOME-version rejection, rollback after an injected mid-install failure, and two consecutive captures into a temporary snapshot. These are filesystem and settings-backend tests. The restored extensions and appearance have **not** been validated in a fresh GNOME graphical session or a disposable VM; no fresh install or nested desktop was available for this work. The current desktop was not used as a restore target, and dconf remained unchanged during the isolated tests. Flatpak theme access was checked from host configuration, not from inside a Flatpak sandbox. Treat these as the remaining UI and sandbox validation steps; dconf equality alone does not establish pixel-identical behavior.
+
 ## Backups and undo
 
 Existing managed files, directories, and symlinks are moved to `~/.dotfiles-backup-<timestamp>/`. GNOME/GTK settings are backed up as `gnome/org-gnome.dconf` and `gnome/org-gtk.dconf`. Each run writes `gnome/rollback.json` and sidecar path lists.
