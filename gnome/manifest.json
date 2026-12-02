@@ -1,0 +1,3232 @@
+{
+  "snapshot_version": 2,
+  "captured_at": "2026-12-02T21:34:38.993947+00:00",
+  "gnome_shell": "51.1",
+  "mutter": "51.1",
+  "source_home": "/home/sam",
+  "home_token": "@GNOME_HOME@",
+  "desktop": "GNOME",
+  "schemas": 116,
+  "settings_keys": 1751,
+  "schema_instances": [
+    {
+      "schema": "org.gnome.desktop.app-folders.folder",
+      "path": "/org/gnome/desktop/app-folders/folders/Pardus/"
+    },
+    {
+      "schema": "org.gnome.desktop.app-folders.folder",
+      "path": "/org/gnome/desktop/app-folders/folders/System/"
+    },
+    {
+      "schema": "org.gnome.desktop.app-folders.folder",
+      "path": "/org/gnome/desktop/app-folders/folders/Utilities/"
+    },
+    {
+      "schema": "org.gnome.desktop.app-folders.folder",
+      "path": "/org/gnome/desktop/app-folders/folders/YaST/"
+    },
+    {
+      "schema": "org.gnome.desktop.notifications.application",
+      "path": "/org/gnome/desktop/notifications/application/cachyos-pi/"
+    },
+    {
+      "schema": "org.gnome.desktop.notifications.application",
+      "path": "/org/gnome/desktop/notifications/application/com-mitchellh-ghostty/"
+    },
+    {
+      "schema": "org.gnome.desktop.notifications.application",
+      "path": "/org/gnome/desktop/notifications/application/com-shellyorg-shelly/"
+    },
+    {
+      "schema": "org.gnome.desktop.notifications.application",
+      "path": "/org/gnome/desktop/notifications/application/discord/"
+    },
+    {
+      "schema": "org.gnome.desktop.notifications.application",
+      "path": "/org/gnome/desktop/notifications/application/firefox/"
+    },
+    {
+      "schema": "org.gnome.desktop.notifications.application",
+      "path": "/org/gnome/desktop/notifications/application/gnome-about-panel/"
+    },
+    {
+      "schema": "org.gnome.desktop.notifications.application",
+      "path": "/org/gnome/desktop/notifications/application/gnome-power-panel/"
+    },
+    {
+      "schema": "org.gnome.desktop.notifications.application",
+      "path": "/org/gnome/desktop/notifications/application/helium/"
+    },
+    {
+      "schema": "org.gnome.desktop.notifications.application",
+      "path": "/org/gnome/desktop/notifications/application/io-github-granafilo-thememanager/"
+    },
+    {
+      "schema": "org.gnome.desktop.notifications.application",
+      "path": "/org/gnome/desktop/notifications/application/org-gnome-nautilus/"
+    },
+    {
+      "schema": "org.gnome.desktop.notifications.application",
+      "path": "/org/gnome/desktop/notifications/application/org-gnome-shell-extensions/"
+    },
+    {
+      "schema": "org.gnome.desktop.notifications.application",
+      "path": "/org/gnome/desktop/notifications/application/org-gnome-systemmonitor/"
+    },
+    {
+      "schema": "org.gnome.desktop.notifications.application",
+      "path": "/org/gnome/desktop/notifications/application/org-gnome-tweaks/"
+    },
+    {
+      "schema": "org.gnome.desktop.notifications.application",
+      "path": "/org/gnome/desktop/notifications/application/steam/"
+    },
+    {
+      "schema": "org.gnome.desktop.notifications.application",
+      "path": "/org/gnome/desktop/notifications/application/vlc/"
+    },
+    {
+      "schema": "org.gnome.desktop.notifications.application",
+      "path": "/org/gnome/desktop/notifications/application/wine-programs-space-lcd-software-v1-0-7-space-lcd-software-v1-0-7/"
+    },
+    {
+      "schema": "org.gnome.desktop.peripherals.tablet",
+      "path": "/org/gnome/desktop/peripherals/tablet/"
+    },
+    {
+      "schema": "org.gnome.desktop.peripherals.touchscreen",
+      "path": "/org/gnome/desktop/peripherals/touchscreen/"
+    },
+    {
+      "schema": "org.gnome.nm-applet.eap",
+      "path": "/org/gnome/nm-applet/eap/0504c02f-1a98-3474-b4d8-1afc7ec508cc/"
+    },
+    {
+      "schema": "org.gnome.nm-applet.eap",
+      "path": "/org/gnome/nm-applet/eap/4c4cdb07-8f36-326f-949c-ee60d94f7787/"
+    },
+    {
+      "schema": "org.gnome.portal.filechooser",
+      "path": "/org/gnome/portal/filechooser/"
+    },
+    {
+      "schema": "org.gnome.portal.filechooser",
+      "path": "/org/gnome/portal/filechooser/firefox/"
+    },
+    {
+      "schema": "org.gnome.portal.filechooser",
+      "path": "/org/gnome/portal/filechooser/org.gnome.Settings/"
+    },
+    {
+      "schema": "org.gnome.shell.extensions.arcmenu.pinned-apps-folders",
+      "path": "/org/gnome/shell/extensions/arcmenu/pinned-apps-folders/"
+    }
+  ],
+  "scrubbed_sensitive_keys": 3,
+  "extensions": [
+    {
+      "uuid": "Vitals@CoreCoding.com",
+      "name": "Vitals",
+      "description": "A glimpse into your computer's temperature, voltage, fan speed, memory usage, processor load, system resources, network speed and storage stats. This is a one stop shop to monitor all of your vital sensors. Uses asynchronous polling to provide a smooth user experience. Feature requests or bugs? Please use GitHub.",
+      "version": 86,
+      "shell_versions": [
+        "45",
+        "46",
+        "47",
+        "48",
+        "49",
+        "50",
+        "51"
+      ],
+      "url": "https://github.com/corecoding/Vitals",
+      "settings_schema": "org.gnome.shell.extensions.vitals",
+      "enabled": false,
+      "state": "disabled",
+      "path": "/home/sam/.local/share/gnome-shell/extensions/Vitals@CoreCoding.com",
+      "user_installed": true,
+      "schema_ids": [
+        "org.gnome.shell.extensions.vitals"
+      ]
+    },
+    {
+      "uuid": "arcmenu@arcmenu.com",
+      "name": "ArcMenu",
+      "description": "Application Menu Extension for GNOME",
+      "version": 74,
+      "shell_versions": [
+        "45",
+        "46",
+        "47",
+        "48",
+        "49",
+        "50",
+        "51"
+      ],
+      "url": "https://gitlab.com/arcmenu/ArcMenu",
+      "settings_schema": "org.gnome.shell.extensions.arcmenu",
+      "enabled": true,
+      "state": "enabled",
+      "path": "/home/sam/.local/share/gnome-shell/extensions/arcmenu@arcmenu.com",
+      "user_installed": true,
+      "schema_ids": [
+        "org.gnome.shell.extensions.arcmenu",
+        "org.gnome.shell.extensions.arcmenu.pinned-apps-folders"
+      ]
+    },
+    {
+      "uuid": "blur-my-shell@aunetx",
+      "name": "Blur my Shell",
+      "description": "Adds blur to GNOME Shell: the top panel, the dash and overview, menus and notifications, the lock screen, and the windows of your applications. Every blur is made of effects you can tune, from a simple blur to Liquid Glass.\n\nPlease report bugs on GitHub instead of in the reviews, as reviews aren't checked for bug reports.",
+      "version": 78,
+      "shell_versions": [
+        "46",
+        "47",
+        "48",
+        "49",
+        "50",
+        "51"
+      ],
+      "url": "https://github.com/aunetx/blur-my-shell",
+      "settings_schema": "org.gnome.shell.extensions.blur-my-shell",
+      "enabled": true,
+      "state": "enabled",
+      "path": "/home/sam/.local/share/gnome-shell/extensions/blur-my-shell@aunetx",
+      "user_installed": true,
+      "schema_ids": [
+        "org.gnome.shell.extensions.blur-my-shell",
+        "org.gnome.shell.extensions.blur-my-shell.appfolder",
+        "org.gnome.shell.extensions.blur-my-shell.applications",
+        "org.gnome.shell.extensions.blur-my-shell.coverflow-alt-tab",
+        "org.gnome.shell.extensions.blur-my-shell.dash-to-dock",
+        "org.gnome.shell.extensions.blur-my-shell.dash-to-panel",
+        "org.gnome.shell.extensions.blur-my-shell.hidetopbar",
+        "org.gnome.shell.extensions.blur-my-shell.lockscreen",
+        "org.gnome.shell.extensions.blur-my-shell.overview",
+        "org.gnome.shell.extensions.blur-my-shell.panel",
+        "org.gnome.shell.extensions.blur-my-shell.popup",
+        "org.gnome.shell.extensions.blur-my-shell.screenshot",
+        "org.gnome.shell.extensions.blur-my-shell.window-list"
+      ]
+    },
+    {
+      "uuid": "caffeine@patapon.info",
+      "name": "Caffeine",
+      "description": "Disable the screensaver and auto suspend",
+      "version": 61,
+      "shell_versions": [
+        "45",
+        "46",
+        "47",
+        "48",
+        "49",
+        "50",
+        "51"
+      ],
+      "url": "https://github.com/eonpatapon/gnome-shell-extension-caffeine",
+      "settings_schema": "org.gnome.shell.extensions.caffeine",
+      "enabled": true,
+      "state": "enabled",
+      "path": "/home/sam/.local/share/gnome-shell/extensions/caffeine@patapon.info",
+      "user_installed": true,
+      "schema_ids": [
+        "org.gnome.shell.extensions.caffeine"
+      ]
+    },
+    {
+      "uuid": "dash-to-panel@jderose9.github.com",
+      "name": "Dash to Panel",
+      "description": "An icon taskbar for the Gnome Shell. This extension moves the dash into the gnome main panel so that the application launchers and system tray are combined into a single panel, similar to that found in KDE Plasma and Windows 7+. A separate dock is no longer needed for easy access to running and favorited applications.\n\nFor a more traditional experience, you may also want to use Tweak Tool to enable Windows > Titlebar Buttons > Minimize & Maximize.\n\nFor the best support, please report any issues on Github. Dash-to-panel is developed and maintained by @jderose9 and @charlesg99.",
+      "version": 74,
+      "shell_versions": [
+        "46",
+        "47",
+        "48",
+        "49",
+        "50",
+        "51"
+      ],
+      "url": "https://github.com/home-sweet-gnome/dash-to-panel",
+      "settings_schema": null,
+      "enabled": true,
+      "state": "enabled",
+      "path": "/home/sam/.local/share/gnome-shell/extensions/dash-to-panel@jderose9.github.com",
+      "user_installed": true,
+      "schema_ids": [
+        "org.gnome.shell.extensions.dash-to-panel"
+      ]
+    },
+    {
+      "uuid": "extension-list@tu.berry",
+      "name": "Extension List",
+      "description": "Manage extensions from the top panel\n\nFor support, please report issues in time via the Homepage link below rather than the review section below it",
+      "version": 46,
+      "shell_versions": [
+        "51"
+      ],
+      "url": "https://github.com/tuberry/extension-list",
+      "settings_schema": "org.gnome.shell.extensions.extension-list",
+      "enabled": true,
+      "state": "enabled",
+      "path": "/home/sam/.local/share/gnome-shell/extensions/extension-list@tu.berry",
+      "user_installed": true,
+      "schema_ids": [
+        "org.gnome.shell.extensions.extension-list"
+      ]
+    },
+    {
+      "uuid": "just-perfection-desktop@just-perfection",
+      "name": "Just Perfection",
+      "description": "Tweak Tool to Customize GNOME Shell, Change the Behavior and Disable UI Elements",
+      "version": 37,
+      "shell_versions": [
+        "45",
+        "46",
+        "47",
+        "48",
+        "49",
+        "50",
+        "51"
+      ],
+      "url": "https://gitlab.gnome.org/jrahmatzadeh/just-perfection",
+      "settings_schema": "org.gnome.shell.extensions.just-perfection",
+      "enabled": true,
+      "state": "enabled",
+      "path": "/home/sam/.local/share/gnome-shell/extensions/just-perfection-desktop@just-perfection",
+      "user_installed": true,
+      "schema_ids": [
+        "org.gnome.shell.extensions.just-perfection"
+      ]
+    },
+    {
+      "uuid": "quake-terminal@diegodario88.github.io",
+      "name": "Quake Terminal",
+      "description": "Quickly launch a terminal in Quake mode using a keyboard shortcut",
+      "version": 43,
+      "shell_versions": [
+        "45",
+        "46",
+        "47",
+        "48",
+        "49",
+        "50",
+        "51"
+      ],
+      "url": "https://github.com/diegodario88/quake-terminal",
+      "settings_schema": "org.gnome.shell.extensions.quake-terminal",
+      "enabled": true,
+      "state": "enabled",
+      "path": "/home/sam/.local/share/gnome-shell/extensions/quake-terminal@diegodario88.github.io",
+      "user_installed": true,
+      "schema_ids": [
+        "org.gnome.shell.extensions.quake-terminal"
+      ]
+    },
+    {
+      "uuid": "status-tray@keithvassallo.com",
+      "name": "Status Tray",
+      "description": "Automatic system tray for applications using the StatusNotifierItem/DBusMenu protocol. Displays tray icons for apps like Discord, Slack, Dropbox, Nextcloud, Steam, and more. Supports symbolic (monochrome) and original icon modes, per-app icon customization, drag-and-drop reordering, overflow icons, and individual icon effect tuning.",
+      "version": 34,
+      "shell_versions": [
+        "46",
+        "47",
+        "48",
+        "49",
+        "50",
+        "51"
+      ],
+      "url": "https://github.com/keithvassallomt/status-tray",
+      "settings_schema": "org.gnome.shell.extensions.status-tray",
+      "enabled": true,
+      "state": "enabled",
+      "path": "/home/sam/.local/share/gnome-shell/extensions/status-tray@keithvassallo.com",
+      "user_installed": true,
+      "schema_ids": [
+        "org.gnome.shell.extensions.status-tray"
+      ]
+    },
+    {
+      "uuid": "user-theme@gnome-shell-extensions.gcampax.github.com",
+      "name": "User Themes",
+      "description": "Load shell themes from user directory.",
+      "version": 78,
+      "shell_versions": [
+        "51"
+      ],
+      "url": "https://gitlab.gnome.org/GNOME/gnome-shell-extensions",
+      "settings_schema": "org.gnome.shell.extensions.user-theme",
+      "enabled": true,
+      "state": "enabled",
+      "path": "/home/sam/.local/share/gnome-shell/extensions/user-theme@gnome-shell-extensions.gcampax.github.com",
+      "user_installed": true,
+      "schema_ids": [
+        "org.gnome.shell.extensions.user-theme"
+      ]
+    }
+  ],
+  "enabled_extensions": [
+    "user-theme@gnome-shell-extensions.gcampax.github.com",
+    "blur-my-shell@aunetx",
+    "caffeine@patapon.info",
+    "dash-to-panel@jderose9.github.com",
+    "just-perfection-desktop@just-perfection",
+    "arcmenu@arcmenu.com",
+    "quake-terminal@diegodario88.github.io",
+    "extension-list@tu.berry",
+    "status-tray@keithvassallo.com"
+  ],
+  "disabled_extensions": [
+    "Vitals@CoreCoding.com"
+  ],
+  "disable_user_extensions": false,
+  "missing_extensions": [],
+  "active_themes": {
+    "gtk": "Catppuccin-Macchiato-Mauve-Dark",
+    "window": "",
+    "shell": "Catppuccin-Macchiato-Mauve-Dark",
+    "gtk3_settings_ini": "adw-gtk3"
+  },
+  "themes": [
+    "Catppuccin-Frappe-Mauve-Dark",
+    "Catppuccin-Frappe-Mauve-Dark-hdpi",
+    "Catppuccin-Frappe-Mauve-Dark-xhdpi",
+    "Catppuccin-Latte-Mauve-Light",
+    "Catppuccin-Latte-Mauve-Light-hdpi",
+    "Catppuccin-Latte-Mauve-Light-xhdpi",
+    "Catppuccin-Macchiato-Mauve-Dark",
+    "Catppuccin-Macchiato-Mauve-Dark-hdpi",
+    "Catppuccin-Macchiato-Mauve-Dark-xhdpi",
+    "Catppuccin-Mocha-Mauve-Dark",
+    "Catppuccin-Mocha-Mauve-Dark-hdpi",
+    "Catppuccin-Mocha-Mauve-Dark-xhdpi",
+    "Colloid",
+    "Colloid-Catppuccin",
+    "Colloid-Catppuccin-hdpi",
+    "Colloid-Catppuccin-xhdpi",
+    "Colloid-Dark",
+    "Colloid-Dark-Catppuccin",
+    "Colloid-Dark-Catppuccin-hdpi",
+    "Colloid-Dark-Catppuccin-xhdpi",
+    "Colloid-Dark-hdpi",
+    "Colloid-Dark-xhdpi",
+    "Colloid-Light",
+    "Colloid-Light-Catppuccin",
+    "Colloid-Light-Catppuccin-hdpi",
+    "Colloid-Light-Catppuccin-xhdpi",
+    "Colloid-Light-hdpi",
+    "Colloid-Light-xhdpi",
+    "Colloid-Pink-Catppuccin",
+    "Colloid-Pink-Catppuccin-hdpi",
+    "Colloid-Pink-Catppuccin-xhdpi",
+    "Colloid-Pink-Dark-Catppuccin",
+    "Colloid-Pink-Dark-Catppuccin-hdpi",
+    "Colloid-Pink-Dark-Catppuccin-xhdpi",
+    "Colloid-Pink-Light-Catppuccin",
+    "Colloid-Pink-Light-Catppuccin-hdpi",
+    "Colloid-Pink-Light-Catppuccin-xhdpi",
+    "Colloid-Purple-Catppuccin",
+    "Colloid-Purple-Catppuccin-hdpi",
+    "Colloid-Purple-Catppuccin-xhdpi",
+    "Colloid-Purple-Dark-Catppuccin",
+    "Colloid-Purple-Dark-Catppuccin-hdpi",
+    "Colloid-Purple-Dark-Catppuccin-xhdpi",
+    "Colloid-Purple-Light-Catppuccin",
+    "Colloid-Purple-Light-Catppuccin-hdpi",
+    "Colloid-Purple-Light-Catppuccin-xhdpi",
+    "Colloid-hdpi",
+    "Colloid-xhdpi",
+    "Fluent",
+    "Fluent-Dark",
+    "Fluent-Light",
+    "Graphite",
+    "Graphite-Dark",
+    "Graphite-Dark-hdpi",
+    "Graphite-Dark-xhdpi",
+    "Graphite-Light",
+    "Graphite-Light-hdpi",
+    "Graphite-Light-xhdpi",
+    "Graphite-hdpi",
+    "Graphite-xhdpi",
+    "Orchis",
+    "Orchis-Dark",
+    "Orchis-Dark-hdpi",
+    "Orchis-Dark-xhdpi",
+    "Orchis-Light",
+    "Orchis-Light-hdpi",
+    "Orchis-Light-xhdpi",
+    "Orchis-hdpi",
+    "Orchis-xhdpi",
+    "WhiteSur-Dark",
+    "WhiteSur-Dark-hdpi",
+    "WhiteSur-Dark-solid",
+    "WhiteSur-Dark-solid-hdpi",
+    "WhiteSur-Dark-solid-xhdpi",
+    "WhiteSur-Dark-xhdpi",
+    "WhiteSur-Light",
+    "WhiteSur-Light-hdpi",
+    "WhiteSur-Light-solid",
+    "WhiteSur-Light-solid-hdpi",
+    "WhiteSur-Light-solid-xhdpi",
+    "WhiteSur-Light-xhdpi"
+  ],
+  "system_themes": [
+    "adw-gtk3",
+    "adw-gtk3-dark"
+  ],
+  "icons": [
+    "Bibata-Modern-Amber",
+    "Bibata-Modern-Classic",
+    "Bibata-Modern-Ice",
+    "Colloid",
+    "Colloid-Catppuccin",
+    "Colloid-Catppuccin-Dark",
+    "Colloid-Catppuccin-Light",
+    "Colloid-Dark",
+    "Colloid-Light",
+    "Colloid-Pink-Catppuccin",
+    "Colloid-Pink-Catppuccin-Dark",
+    "Colloid-Pink-Catppuccin-Light",
+    "Colloid-Purple-Catppuccin",
+    "Colloid-Purple-Catppuccin-Dark",
+    "Colloid-Purple-Catppuccin-Light",
+    "MoreWaita",
+    "Papirus",
+    "Papirus-Catppuccin-Frappe-Mauve",
+    "Papirus-Catppuccin-Latte-Mauve",
+    "Papirus-Catppuccin-Macchiato-Mauve",
+    "Papirus-Catppuccin-Mocha-Lavender",
+    "Papirus-Catppuccin-Mocha-Mauve",
+    "Papirus-Catppuccin-Mocha-Rosewater",
+    "Papirus-Dark",
+    "Papirus-Light",
+    "Tela",
+    "Tela-circle",
+    "Tela-circle-dark",
+    "Tela-circle-light",
+    "Tela-dark",
+    "Tela-light",
+    "WhiteSur",
+    "WhiteSur-dark",
+    "WhiteSur-light",
+    "catppuccin-frappe-lavender-cursors",
+    "catppuccin-frappe-mauve-cursors",
+    "catppuccin-latte-lavender-cursors",
+    "catppuccin-latte-mauve-cursors",
+    "catppuccin-macchiato-lavender-cursors",
+    "catppuccin-macchiato-mauve-cursors",
+    "catppuccin-mocha-blue-cursors",
+    "catppuccin-mocha-lavender-cursors",
+    "catppuccin-mocha-mauve-cursors",
+    "catppuccin-mocha-pink-cursors",
+    "catppuccin-mocha-rosewater-cursors",
+    "default",
+    "hicolor"
+  ],
+  "system_icons": [
+    "Adwaita",
+    "AdwaitaLegacy",
+    "breeze",
+    "breeze-dark"
+  ],
+  "missing_icon_parents": [],
+  "wallpapers": [
+    "2026-10-30-23-08-07-alexander-slattery-LI748t0BK8w-unsplash.jpg",
+    "2026-11-01-22-06-17-misty-autumn-forest-reflected-calm-lake.jpg",
+    "2026-11-01-22-06-17-misty-forest-reflection-calm-lake.jpg",
+    "2026-11-07-23-10-24-wallhaven-jel1jq.jpg",
+    "2026-11-07-23-10-24-wallhaven-yqg6r7.jpg",
+    "2026-11-07-23-10-24-wallhaven-yqkl97.jpg",
+    "2026-12-02-00-14-07-arch-black-4k.png",
+    "2026-12-02-00-14-07-various-arch-1-4k.png",
+    "2026-12-02-00-14-07-various-arch-2-4k.png",
+    "2026-12-02-00-14-17-flatppuccin_4k_macchiato_inverted.png",
+    "2026-12-02-00-14-31-evening-sky.png",
+    "2026-12-02-00-14-31-forrest.png",
+    "2026-12-02-00-14-31-shaded_landscape.png",
+    "2026-12-02-00-14-31-tropic_island_night.jpg",
+    "2026-12-02-00-15-04-4k-astronaut.jpg",
+    "2026-12-02-00-15-04-Lowpoly_Street.webp",
+    "2026-12-02-00-15-04-cozy-dreamy-room.jpg",
+    "2026-12-02-00-15-04-crimson-bloom-serenity.jpg",
+    "2026-12-02-00-15-04-enchanted-forest-mushroom-deer-pastel-dreamy-desktop-wallpaper.jpg",
+    "2026-12-02-00-15-04-ghibli-style-wallpaper.jpg",
+    "2026-12-02-00-15-04-jupiter.webp",
+    "2026-12-02-00-15-04-rainy-road-reverie.jpg",
+    "2026-12-02-00-15-04-space.webp",
+    "2026-12-02-00-15-04-sushi.jpg",
+    "2026-12-02-00-15-04-totoro-flower-crown-night-forest-aesthetic-desktop-wallpaper.jpg"
+  ],
+  "referenced_wallpapers": [],
+  "wallpaper_remap": {},
+  "fonts": {
+    "families": [
+      "Adwaita Sans",
+      "Adwaita Mono",
+      "Adwaita Sans Bold",
+      "Hack Nerd Font Mono"
+    ],
+    "resolved": [
+      {
+        "pattern": "Adwaita Sans:style=Regular",
+        "family": "Adwaita Sans",
+        "style": "Regular",
+        "file": "/usr/share/fonts/Adwaita/AdwaitaSans-Regular.ttf"
+      },
+      {
+        "pattern": "Adwaita Sans:style=Bold",
+        "family": "Adwaita Sans",
+        "style": "Bold",
+        "file": "/usr/share/fonts/Adwaita/AdwaitaSans-Regular.ttf"
+      },
+      {
+        "pattern": "Adwaita Sans:style=Italic",
+        "family": "Adwaita Sans",
+        "style": "Italic",
+        "file": "/usr/share/fonts/Adwaita/AdwaitaSans-Italic.ttf"
+      },
+      {
+        "pattern": "Adwaita Sans:style=Bold Italic",
+        "family": "Adwaita Sans",
+        "style": "Bold Italic",
+        "file": "/usr/share/fonts/Adwaita/AdwaitaSans-Italic.ttf"
+      },
+      {
+        "pattern": "Adwaita Mono:style=Regular",
+        "family": "Adwaita Mono",
+        "style": "Regular",
+        "file": "/usr/share/fonts/Adwaita/AdwaitaMono-Regular.ttf"
+      },
+      {
+        "pattern": "Adwaita Mono:style=Bold",
+        "family": "Adwaita Mono",
+        "style": "Bold",
+        "file": "/usr/share/fonts/Adwaita/AdwaitaMono-Bold.ttf"
+      },
+      {
+        "pattern": "Adwaita Mono:style=Italic",
+        "family": "Adwaita Mono",
+        "style": "Italic",
+        "file": "/usr/share/fonts/Adwaita/AdwaitaMono-Italic.ttf"
+      },
+      {
+        "pattern": "Adwaita Mono:style=Bold Italic",
+        "family": "Adwaita Mono",
+        "style": "Bold Italic",
+        "file": "/usr/share/fonts/Adwaita/AdwaitaMono-BoldItalic.ttf"
+      },
+      {
+        "pattern": "Adwaita Sans Bold:style=Regular",
+        "family": "Noto Sans",
+        "style": "Regular",
+        "file": "/usr/share/fonts/noto/NotoSans-Regular.ttf"
+      },
+      {
+        "pattern": "Adwaita Sans Bold:style=Bold",
+        "family": "Noto Sans",
+        "style": "Bold",
+        "file": "/usr/share/fonts/noto/NotoSans-Bold.ttf"
+      },
+      {
+        "pattern": "Adwaita Sans Bold:style=Italic",
+        "family": "Noto Sans",
+        "style": "Italic",
+        "file": "/usr/share/fonts/noto/NotoSans-Italic.ttf"
+      },
+      {
+        "pattern": "Adwaita Sans Bold:style=Bold Italic",
+        "family": "Noto Sans",
+        "style": "Bold Italic",
+        "file": "/usr/share/fonts/noto/NotoSans-BoldItalic.ttf"
+      },
+      {
+        "pattern": "Hack Nerd Font Mono:style=Regular",
+        "family": "Noto Sans Mono",
+        "style": "Regular",
+        "file": "/usr/share/fonts/noto/NotoSansMono-Regular.ttf"
+      },
+      {
+        "pattern": "Hack Nerd Font Mono:style=Bold",
+        "family": "Noto Sans Mono",
+        "style": "Bold",
+        "file": "/usr/share/fonts/noto/NotoSansMono-Bold.ttf"
+      },
+      {
+        "pattern": "Hack Nerd Font Mono:style=Italic",
+        "family": "Noto Sans Mono",
+        "style": "Regular",
+        "file": "/usr/share/fonts/noto/NotoSansMono-Regular.ttf"
+      },
+      {
+        "pattern": "Hack Nerd Font Mono:style=Bold Italic",
+        "family": "Noto Sans Mono",
+        "style": "Regular",
+        "file": "/usr/share/fonts/noto/NotoSansMono-Regular.ttf"
+      },
+      {
+        "pattern": "sans-serif",
+        "family": "Noto Sans",
+        "style": "Regular",
+        "file": "/usr/share/fonts/noto/NotoSans-Regular.ttf"
+      },
+      {
+        "pattern": "monospace",
+        "family": "Noto Sans Mono",
+        "style": "Regular",
+        "file": "/usr/share/fonts/noto/NotoSansMono-Regular.ttf"
+      },
+      {
+        "pattern": "serif",
+        "family": "Noto Serif",
+        "style": "Regular",
+        "file": "/usr/share/fonts/noto/NotoSerif-Regular.ttf"
+      },
+      {
+        "pattern": "emoji",
+        "family": "Noto Color Emoji",
+        "style": "Regular",
+        "file": "/usr/share/fonts/noto/NotoColorEmoji.ttf"
+      }
+    ],
+    "system_files": {
+      "AdwaitaSans-Regular.ttf": "/usr/share/fonts/Adwaita/AdwaitaSans-Regular.ttf",
+      "AdwaitaSans-Italic.ttf": "/usr/share/fonts/Adwaita/AdwaitaSans-Italic.ttf",
+      "AdwaitaMono-Regular.ttf": "/usr/share/fonts/Adwaita/AdwaitaMono-Regular.ttf",
+      "AdwaitaMono-Bold.ttf": "/usr/share/fonts/Adwaita/AdwaitaMono-Bold.ttf",
+      "AdwaitaMono-Italic.ttf": "/usr/share/fonts/Adwaita/AdwaitaMono-Italic.ttf",
+      "AdwaitaMono-BoldItalic.ttf": "/usr/share/fonts/Adwaita/AdwaitaMono-BoldItalic.ttf",
+      "NotoSans-Regular.ttf": "/usr/share/fonts/noto/NotoSans-Regular.ttf",
+      "NotoSans-Bold.ttf": "/usr/share/fonts/noto/NotoSans-Bold.ttf",
+      "NotoSans-Italic.ttf": "/usr/share/fonts/noto/NotoSans-Italic.ttf",
+      "NotoSans-BoldItalic.ttf": "/usr/share/fonts/noto/NotoSans-BoldItalic.ttf",
+      "NotoSansMono-Regular.ttf": "/usr/share/fonts/noto/NotoSansMono-Regular.ttf",
+      "NotoSansMono-Bold.ttf": "/usr/share/fonts/noto/NotoSansMono-Bold.ttf",
+      "NotoSerif-Regular.ttf": "/usr/share/fonts/noto/NotoSerif-Regular.ttf",
+      "NotoColorEmoji.ttf": "/usr/share/fonts/noto/NotoColorEmoji.ttf"
+    },
+    "user_files": []
+  },
+  "monitors": [
+    {
+      "connector": "HDMI-1",
+      "vendor": "DEL",
+      "product": "DELL S3422DWG",
+      "serial": "7364KK3",
+      "disabled": false,
+      "width": 3440,
+      "height": 1440,
+      "rate": 99.982,
+      "scale": 1.0,
+      "primary": true
+    },
+    {
+      "connector": "DP-4",
+      "vendor": "DEL",
+      "product": "DELL S3422DWG",
+      "serial": "7364KK3",
+      "disabled": true
+    }
+  ],
+  "active": {
+    "gtk_theme": "Catppuccin-Macchiato-Mauve-Dark",
+    "icon_theme": "Papirus-Catppuccin-Macchiato-Mauve",
+    "cursor_theme": "catppuccin-macchiato-lavender-cursors",
+    "cursor_size": "24",
+    "wallpaper": "file://@GNOME_HOME@/.local/share/backgrounds/2026-11-07-23-10-24-wallhaven-yqg6r7.jpg",
+    "color_scheme": "prefer-dark",
+    "accent_color": "blue"
+  },
+  "targets": [
+    ".local/share/themes/Catppuccin-Frappe-Mauve-Dark",
+    ".local/share/themes/Catppuccin-Frappe-Mauve-Dark-hdpi",
+    ".local/share/themes/Catppuccin-Frappe-Mauve-Dark-xhdpi",
+    ".local/share/themes/Catppuccin-Latte-Mauve-Light",
+    ".local/share/themes/Catppuccin-Latte-Mauve-Light-hdpi",
+    ".local/share/themes/Catppuccin-Latte-Mauve-Light-xhdpi",
+    ".local/share/themes/Catppuccin-Macchiato-Mauve-Dark",
+    ".local/share/themes/Catppuccin-Macchiato-Mauve-Dark-hdpi",
+    ".local/share/themes/Catppuccin-Macchiato-Mauve-Dark-xhdpi",
+    ".local/share/themes/Catppuccin-Mocha-Mauve-Dark",
+    ".local/share/themes/Catppuccin-Mocha-Mauve-Dark-hdpi",
+    ".local/share/themes/Catppuccin-Mocha-Mauve-Dark-xhdpi",
+    ".local/share/themes/Colloid",
+    ".local/share/themes/Colloid-Catppuccin",
+    ".local/share/themes/Colloid-Catppuccin-hdpi",
+    ".local/share/themes/Colloid-Catppuccin-xhdpi",
+    ".local/share/themes/Colloid-Dark",
+    ".local/share/themes/Colloid-Dark-Catppuccin",
+    ".local/share/themes/Colloid-Dark-Catppuccin-hdpi",
+    ".local/share/themes/Colloid-Dark-Catppuccin-xhdpi",
+    ".local/share/themes/Colloid-Dark-hdpi",
+    ".local/share/themes/Colloid-Dark-xhdpi",
+    ".local/share/themes/Colloid-Light",
+    ".local/share/themes/Colloid-Light-Catppuccin",
+    ".local/share/themes/Colloid-Light-Catppuccin-hdpi",
+    ".local/share/themes/Colloid-Light-Catppuccin-xhdpi",
+    ".local/share/themes/Colloid-Light-hdpi",
+    ".local/share/themes/Colloid-Light-xhdpi",
+    ".local/share/themes/Colloid-Pink-Catppuccin",
+    ".local/share/themes/Colloid-Pink-Catppuccin-hdpi",
+    ".local/share/themes/Colloid-Pink-Catppuccin-xhdpi",
+    ".local/share/themes/Colloid-Pink-Dark-Catppuccin",
+    ".local/share/themes/Colloid-Pink-Dark-Catppuccin-hdpi",
+    ".local/share/themes/Colloid-Pink-Dark-Catppuccin-xhdpi",
+    ".local/share/themes/Colloid-Pink-Light-Catppuccin",
+    ".local/share/themes/Colloid-Pink-Light-Catppuccin-hdpi",
+    ".local/share/themes/Colloid-Pink-Light-Catppuccin-xhdpi",
+    ".local/share/themes/Colloid-Purple-Catppuccin",
+    ".local/share/themes/Colloid-Purple-Catppuccin-hdpi",
+    ".local/share/themes/Colloid-Purple-Catppuccin-xhdpi",
+    ".local/share/themes/Colloid-Purple-Dark-Catppuccin",
+    ".local/share/themes/Colloid-Purple-Dark-Catppuccin-hdpi",
+    ".local/share/themes/Colloid-Purple-Dark-Catppuccin-xhdpi",
+    ".local/share/themes/Colloid-Purple-Light-Catppuccin",
+    ".local/share/themes/Colloid-Purple-Light-Catppuccin-hdpi",
+    ".local/share/themes/Colloid-Purple-Light-Catppuccin-xhdpi",
+    ".local/share/themes/Colloid-hdpi",
+    ".local/share/themes/Colloid-xhdpi",
+    ".local/share/themes/Fluent",
+    ".local/share/themes/Fluent-Dark",
+    ".local/share/themes/Fluent-Light",
+    ".local/share/themes/Graphite",
+    ".local/share/themes/Graphite-Dark",
+    ".local/share/themes/Graphite-Dark-hdpi",
+    ".local/share/themes/Graphite-Dark-xhdpi",
+    ".local/share/themes/Graphite-Light",
+    ".local/share/themes/Graphite-Light-hdpi",
+    ".local/share/themes/Graphite-Light-xhdpi",
+    ".local/share/themes/Graphite-hdpi",
+    ".local/share/themes/Graphite-xhdpi",
+    ".local/share/themes/Orchis",
+    ".local/share/themes/Orchis-Dark",
+    ".local/share/themes/Orchis-Dark-hdpi",
+    ".local/share/themes/Orchis-Dark-xhdpi",
+    ".local/share/themes/Orchis-Light",
+    ".local/share/themes/Orchis-Light-hdpi",
+    ".local/share/themes/Orchis-Light-xhdpi",
+    ".local/share/themes/Orchis-hdpi",
+    ".local/share/themes/Orchis-xhdpi",
+    ".local/share/themes/WhiteSur-Dark",
+    ".local/share/themes/WhiteSur-Dark-hdpi",
+    ".local/share/themes/WhiteSur-Dark-solid",
+    ".local/share/themes/WhiteSur-Dark-solid-hdpi",
+    ".local/share/themes/WhiteSur-Dark-solid-xhdpi",
+    ".local/share/themes/WhiteSur-Dark-xhdpi",
+    ".local/share/themes/WhiteSur-Light",
+    ".local/share/themes/WhiteSur-Light-hdpi",
+    ".local/share/themes/WhiteSur-Light-solid",
+    ".local/share/themes/WhiteSur-Light-solid-hdpi",
+    ".local/share/themes/WhiteSur-Light-solid-xhdpi",
+    ".local/share/themes/WhiteSur-Light-xhdpi",
+    ".local/share/themes/adw-gtk3",
+    ".local/share/themes/adw-gtk3-dark",
+    ".local/share/icons/Bibata-Modern-Amber",
+    ".local/share/icons/Bibata-Modern-Classic",
+    ".local/share/icons/Bibata-Modern-Ice",
+    ".local/share/icons/Colloid",
+    ".local/share/icons/Colloid-Catppuccin",
+    ".local/share/icons/Colloid-Catppuccin-Dark",
+    ".local/share/icons/Colloid-Catppuccin-Light",
+    ".local/share/icons/Colloid-Dark",
+    ".local/share/icons/Colloid-Light",
+    ".local/share/icons/Colloid-Pink-Catppuccin",
+    ".local/share/icons/Colloid-Pink-Catppuccin-Dark",
+    ".local/share/icons/Colloid-Pink-Catppuccin-Light",
+    ".local/share/icons/Colloid-Purple-Catppuccin",
+    ".local/share/icons/Colloid-Purple-Catppuccin-Dark",
+    ".local/share/icons/Colloid-Purple-Catppuccin-Light",
+    ".local/share/icons/MoreWaita",
+    ".local/share/icons/Papirus",
+    ".local/share/icons/Papirus-Catppuccin-Frappe-Mauve",
+    ".local/share/icons/Papirus-Catppuccin-Latte-Mauve",
+    ".local/share/icons/Papirus-Catppuccin-Macchiato-Mauve",
+    ".local/share/icons/Papirus-Catppuccin-Mocha-Lavender",
+    ".local/share/icons/Papirus-Catppuccin-Mocha-Mauve",
+    ".local/share/icons/Papirus-Catppuccin-Mocha-Rosewater",
+    ".local/share/icons/Papirus-Dark",
+    ".local/share/icons/Papirus-Light",
+    ".local/share/icons/Tela",
+    ".local/share/icons/Tela-circle",
+    ".local/share/icons/Tela-circle-dark",
+    ".local/share/icons/Tela-circle-light",
+    ".local/share/icons/Tela-dark",
+    ".local/share/icons/Tela-light",
+    ".local/share/icons/WhiteSur",
+    ".local/share/icons/WhiteSur-dark",
+    ".local/share/icons/WhiteSur-light",
+    ".local/share/icons/catppuccin-frappe-lavender-cursors",
+    ".local/share/icons/catppuccin-frappe-mauve-cursors",
+    ".local/share/icons/catppuccin-latte-lavender-cursors",
+    ".local/share/icons/catppuccin-latte-mauve-cursors",
+    ".local/share/icons/catppuccin-macchiato-lavender-cursors",
+    ".local/share/icons/catppuccin-macchiato-mauve-cursors",
+    ".local/share/icons/catppuccin-mocha-blue-cursors",
+    ".local/share/icons/catppuccin-mocha-lavender-cursors",
+    ".local/share/icons/catppuccin-mocha-mauve-cursors",
+    ".local/share/icons/catppuccin-mocha-pink-cursors",
+    ".local/share/icons/catppuccin-mocha-rosewater-cursors",
+    ".local/share/icons/default",
+    ".local/share/icons/hicolor",
+    ".local/share/icons/Adwaita",
+    ".local/share/icons/AdwaitaLegacy",
+    ".local/share/icons/breeze",
+    ".local/share/icons/breeze-dark",
+    ".local/share/gnome-shell/extensions/Vitals@CoreCoding.com",
+    ".local/share/gnome-shell/extensions/arcmenu@arcmenu.com",
+    ".local/share/gnome-shell/extensions/blur-my-shell@aunetx",
+    ".local/share/gnome-shell/extensions/caffeine@patapon.info",
+    ".local/share/gnome-shell/extensions/dash-to-panel@jderose9.github.com",
+    ".local/share/gnome-shell/extensions/extension-list@tu.berry",
+    ".local/share/gnome-shell/extensions/just-perfection-desktop@just-perfection",
+    ".local/share/gnome-shell/extensions/quake-terminal@diegodario88.github.io",
+    ".local/share/gnome-shell/extensions/status-tray@keithvassallo.com",
+    ".local/share/gnome-shell/extensions/user-theme@gnome-shell-extensions.gcampax.github.com",
+    ".config/gnome-theme-manager",
+    ".config/gtk-3.0",
+    ".config/gtk-4.0",
+    ".config/qt5ct",
+    ".config/qt6ct",
+    ".config/xsettingsd",
+    ".var/app/io.github.granafilo.ThemeManager/data/gnome-theme-manager/backups/gtk.css_1796199086353",
+    ".local/share/applications",
+    ".local/share/desktop-directories",
+    ".config/mimeapps.list",
+    ".config/monitors.xml",
+    ".icons/default",
+    ".config/autostart",
+    ".config/systemd/user",
+    ".local/share/flatpak/overrides",
+    ".config/ghostty/config",
+    ".config/fastfetch",
+    ".local/share/backgrounds/2026-10-30-23-08-07-alexander-slattery-LI748t0BK8w-unsplash.jpg",
+    ".local/share/backgrounds/2026-11-01-22-06-17-misty-autumn-forest-reflected-calm-lake.jpg",
+    ".local/share/backgrounds/2026-11-01-22-06-17-misty-forest-reflection-calm-lake.jpg",
+    ".local/share/backgrounds/2026-11-07-23-10-24-wallhaven-jel1jq.jpg",
+    ".local/share/backgrounds/2026-11-07-23-10-24-wallhaven-yqg6r7.jpg",
+    ".local/share/backgrounds/2026-11-07-23-10-24-wallhaven-yqkl97.jpg",
+    ".local/share/backgrounds/2026-12-02-00-14-07-arch-black-4k.png",
+    ".local/share/backgrounds/2026-12-02-00-14-07-various-arch-1-4k.png",
+    ".local/share/backgrounds/2026-12-02-00-14-07-various-arch-2-4k.png",
+    ".local/share/backgrounds/2026-12-02-00-14-17-flatppuccin_4k_macchiato_inverted.png",
+    ".local/share/backgrounds/2026-12-02-00-14-31-evening-sky.png",
+    ".local/share/backgrounds/2026-12-02-00-14-31-forrest.png",
+    ".local/share/backgrounds/2026-12-02-00-14-31-shaded_landscape.png",
+    ".local/share/backgrounds/2026-12-02-00-14-31-tropic_island_night.jpg",
+    ".local/share/backgrounds/2026-12-02-00-15-04-4k-astronaut.jpg",
+    ".local/share/backgrounds/2026-12-02-00-15-04-Lowpoly_Street.webp",
+    ".local/share/backgrounds/2026-12-02-00-15-04-cozy-dreamy-room.jpg",
+    ".local/share/backgrounds/2026-12-02-00-15-04-crimson-bloom-serenity.jpg",
+    ".local/share/backgrounds/2026-12-02-00-15-04-enchanted-forest-mushroom-deer-pastel-dreamy-desktop-wallpaper.jpg",
+    ".local/share/backgrounds/2026-12-02-00-15-04-ghibli-style-wallpaper.jpg",
+    ".local/share/backgrounds/2026-12-02-00-15-04-jupiter.webp",
+    ".local/share/backgrounds/2026-12-02-00-15-04-rainy-road-reverie.jpg",
+    ".local/share/backgrounds/2026-12-02-00-15-04-space.webp",
+    ".local/share/backgrounds/2026-12-02-00-15-04-sushi.jpg",
+    ".local/share/backgrounds/2026-12-02-00-15-04-totoro-flower-crown-night-forest-aesthetic-desktop-wallpaper.jpg",
+    ".local/share/fonts/gnome-snapshot/AdwaitaMono-Bold.ttf",
+    ".local/share/fonts/gnome-snapshot/AdwaitaMono-BoldItalic.ttf",
+    ".local/share/fonts/gnome-snapshot/AdwaitaMono-Italic.ttf",
+    ".local/share/fonts/gnome-snapshot/AdwaitaMono-Regular.ttf",
+    ".local/share/fonts/gnome-snapshot/AdwaitaSans-Italic.ttf",
+    ".local/share/fonts/gnome-snapshot/AdwaitaSans-Regular.ttf",
+    ".local/share/fonts/gnome-snapshot/NotoColorEmoji.ttf",
+    ".local/share/fonts/gnome-snapshot/NotoSans-Bold.ttf",
+    ".local/share/fonts/gnome-snapshot/NotoSans-BoldItalic.ttf",
+    ".local/share/fonts/gnome-snapshot/NotoSans-Italic.ttf",
+    ".local/share/fonts/gnome-snapshot/NotoSans-Regular.ttf",
+    ".local/share/fonts/gnome-snapshot/NotoSansMono-Bold.ttf",
+    ".local/share/fonts/gnome-snapshot/NotoSansMono-Regular.ttf",
+    ".local/share/fonts/gnome-snapshot/NotoSerif-Regular.ttf"
+  ],
+  "repo_managed_targets": [
+    ".config/ghostty/config",
+    ".config/fastfetch",
+    ".local/bin/ghostty-init",
+    ".local/bin/catfetch"
+  ],
+  "archives": [
+    "themes-000.tar.gz",
+    "themes-001.tar.gz",
+    "themes-002.tar.gz",
+    "themes-003.tar.gz",
+    "themes-004.tar.gz",
+    "themes-005.tar.gz",
+    "themes-006.tar.gz",
+    "themes-007.tar.gz",
+    "themes-008.tar.gz",
+    "themes-009.tar.gz",
+    "themes-010.tar.gz",
+    "themes-011.tar.gz",
+    "themes-012.tar.gz",
+    "themes-013.tar.gz",
+    "themes-014.tar.gz",
+    "themes-015.tar.gz",
+    "themes-016.tar.gz",
+    "themes-017.tar.gz",
+    "themes-018.tar.gz",
+    "themes-019.tar.gz",
+    "themes-020.tar.gz",
+    "themes-021.tar.gz",
+    "themes-022.tar.gz",
+    "themes-023.tar.gz",
+    "themes-024.tar.gz",
+    "themes-025.tar.gz",
+    "themes-026.tar.gz",
+    "themes-027.tar.gz",
+    "themes-028.tar.gz",
+    "themes-029.tar.gz",
+    "themes-030.tar.gz",
+    "themes-031.tar.gz",
+    "themes-032.tar.gz",
+    "themes-033.tar.gz",
+    "themes-034.tar.gz",
+    "themes-035.tar.gz",
+    "themes-036.tar.gz",
+    "themes-037.tar.gz",
+    "themes-038.tar.gz",
+    "themes-039.tar.gz",
+    "themes-040.tar.gz",
+    "themes-041.tar.gz",
+    "themes-042.tar.gz",
+    "themes-043.tar.gz",
+    "themes-044.tar.gz",
+    "themes-045.tar.gz",
+    "themes-046.tar.gz",
+    "themes-047.tar.gz",
+    "themes-048.tar.gz",
+    "themes-049.tar.gz",
+    "themes-050.tar.gz",
+    "themes-051.tar.gz",
+    "themes-052.tar.gz",
+    "themes-053.tar.gz",
+    "themes-054.tar.gz",
+    "themes-055.tar.gz",
+    "themes-056.tar.gz",
+    "themes-057.tar.gz",
+    "themes-058.tar.gz",
+    "themes-059.tar.gz",
+    "themes-060.tar.gz",
+    "themes-061.tar.gz",
+    "themes-062.tar.gz",
+    "themes-063.tar.gz",
+    "themes-064.tar.gz",
+    "themes-065.tar.gz",
+    "themes-066.tar.gz",
+    "themes-067.tar.gz",
+    "themes-068.tar.gz",
+    "themes-069.tar.gz",
+    "themes-070.tar.gz",
+    "themes-071.tar.gz",
+    "themes-072.tar.gz",
+    "themes-073.tar.gz",
+    "themes-074.tar.gz",
+    "themes-075.tar.gz",
+    "themes-076.tar.gz",
+    "themes-077.tar.gz",
+    "themes-078.tar.gz",
+    "themes-079.tar.gz",
+    "themes-080.tar.gz",
+    "system-themes.tar.gz",
+    "icons-000.tar.gz",
+    "icons-001.tar.gz",
+    "icons-002.tar.gz",
+    "icons-003.tar.gz",
+    "icons-004.tar.gz",
+    "icons-005.tar.gz",
+    "icons-006.tar.gz",
+    "icons-007.tar.gz",
+    "icons-008.tar.gz",
+    "icons-009.tar.gz",
+    "icons-010.tar.gz",
+    "icons-011.tar.gz",
+    "icons-012.tar.gz",
+    "icons-013.tar.gz",
+    "icons-014.tar.gz",
+    "icons-015.tar.gz",
+    "icons-016.tar.gz",
+    "icons-017.tar.gz",
+    "icons-018.tar.gz",
+    "icons-019.tar.gz",
+    "icons-020.tar.gz",
+    "icons-021.tar.gz",
+    "icons-022.tar.gz",
+    "icons-023.tar.gz",
+    "icons-024.tar.gz",
+    "icons-025.tar.gz",
+    "icons-026.tar.gz",
+    "icons-027.tar.gz",
+    "icons-028.tar.gz",
+    "icons-029.tar.gz",
+    "icons-030.tar.gz",
+    "icons-031.tar.gz",
+    "icons-032.tar.gz",
+    "icons-033.tar.gz",
+    "icons-034.tar.gz",
+    "icons-035.tar.gz",
+    "icons-036.tar.gz",
+    "icons-037.tar.gz",
+    "icons-038.tar.gz",
+    "icons-039.tar.gz",
+    "icons-040.tar.gz",
+    "icons-041.tar.gz",
+    "icons-042.tar.gz",
+    "icons-043.tar.gz",
+    "icons-044.tar.gz",
+    "icons-045.tar.gz",
+    "icons-046.tar.gz",
+    "system-icons.tar.gz",
+    "extensions.tar.gz",
+    "config.tar.gz",
+    "background-000.tar.gz",
+    "background-001.tar.gz",
+    "background-002.tar.gz",
+    "background-003.tar.gz",
+    "background-004.tar.gz",
+    "background-005.tar.gz",
+    "background-006.tar.gz",
+    "background-007.tar.gz",
+    "background-008.tar.gz",
+    "background-009.tar.gz",
+    "background-010.tar.gz",
+    "background-011.tar.gz",
+    "background-012.tar.gz",
+    "background-013.tar.gz",
+    "background-014.tar.gz",
+    "background-015.tar.gz",
+    "background-016.tar.gz",
+    "background-017.tar.gz",
+    "background-018.tar.gz",
+    "background-019.tar.gz",
+    "background-020.tar.gz",
+    "background-021.tar.gz",
+    "background-022.tar.gz",
+    "background-023.tar.gz",
+    "background-024.tar.gz",
+    "fonts.tar.gz",
+    "system.tar.gz"
+  ],
+  "archive_stats": {
+    "themes-000.tar.gz": {
+      "compressed": 223279,
+      "extracted": 1130527
+    },
+    "themes-001.tar.gz": {
+      "compressed": 15315,
+      "extracted": 22792
+    },
+    "themes-002.tar.gz": {
+      "compressed": 16908,
+      "extracted": 23889
+    },
+    "themes-003.tar.gz": {
+      "compressed": 221005,
+      "extracted": 1125242
+    },
+    "themes-004.tar.gz": {
+      "compressed": 15799,
+      "extracted": 23148
+    },
+    "themes-005.tar.gz": {
+      "compressed": 17605,
+      "extracted": 24514
+    },
+    "themes-006.tar.gz": {
+      "compressed": 223654,
+      "extracted": 1130760
+    },
+    "themes-007.tar.gz": {
+      "compressed": 15292,
+      "extracted": 22785
+    },
+    "themes-008.tar.gz": {
+      "compressed": 16993,
+      "extracted": 23923
+    },
+    "themes-009.tar.gz": {
+      "compressed": 223066,
+      "extracted": 1130318
+    },
+    "themes-010.tar.gz": {
+      "compressed": 15330,
+      "extracted": 22690
+    },
+    "themes-011.tar.gz": {
+      "compressed": 16752,
+      "extracted": 23717
+    },
+    "themes-012.tar.gz": {
+      "compressed": 254990,
+      "extracted": 1923003
+    },
+    "themes-013.tar.gz": {
+      "compressed": 256563,
+      "extracted": 1942760
+    },
+    "themes-014.tar.gz": {
+      "compressed": 7975,
+      "extracted": 46871
+    },
+    "themes-015.tar.gz": {
+      "compressed": 7954,
+      "extracted": 59411
+    },
+    "themes-016.tar.gz": {
+      "compressed": 254810,
+      "extracted": 1929058
+    },
+    "themes-017.tar.gz": {
+      "compressed": 256790,
+      "extracted": 1948253
+    },
+    "themes-018.tar.gz": {
+      "compressed": 8028,
+      "extracted": 46871
+    },
+    "themes-019.tar.gz": {
+      "compressed": 7904,
+      "extracted": 59411
+    },
+    "themes-020.tar.gz": {
+      "compressed": 7978,
+      "extracted": 46871
+    },
+    "themes-021.tar.gz": {
+      "compressed": 7918,
+      "extracted": 59411
+    },
+    "themes-022.tar.gz": {
+      "compressed": 254896,
+      "extracted": 1922015
+    },
+    "themes-023.tar.gz": {
+      "compressed": 256565,
+      "extracted": 1942261
+    },
+    "themes-024.tar.gz": {
+      "compressed": 7913,
+      "extracted": 46473
+    },
+    "themes-025.tar.gz": {
+      "compressed": 7874,
+      "extracted": 59013
+    },
+    "themes-026.tar.gz": {
+      "compressed": 7915,
+      "extracted": 46473
+    },
+    "themes-027.tar.gz": {
+      "compressed": 7848,
+      "extracted": 59013
+    },
+    "themes-028.tar.gz": {
+      "compressed": 256871,
+      "extracted": 1944100
+    },
+    "themes-029.tar.gz": {
+      "compressed": 7991,
+      "extracted": 46871
+    },
+    "themes-030.tar.gz": {
+      "compressed": 7925,
+      "extracted": 59411
+    },
+    "themes-031.tar.gz": {
+      "compressed": 256980,
+      "extracted": 1948241
+    },
+    "themes-032.tar.gz": {
+      "compressed": 7969,
+      "extracted": 46871
+    },
+    "themes-033.tar.gz": {
+      "compressed": 7914,
+      "extracted": 59411
+    },
+    "themes-034.tar.gz": {
+      "compressed": 257061,
+      "extracted": 1943601
+    },
+    "themes-035.tar.gz": {
+      "compressed": 7977,
+      "extracted": 46473
+    },
+    "themes-036.tar.gz": {
+      "compressed": 7850,
+      "extracted": 59013
+    },
+    "themes-037.tar.gz": {
+      "compressed": 256881,
+      "extracted": 1942826
+    },
+    "themes-038.tar.gz": {
+      "compressed": 7971,
+      "extracted": 46871
+    },
+    "themes-039.tar.gz": {
+      "compressed": 7914,
+      "extracted": 59411
+    },
+    "themes-040.tar.gz": {
+      "compressed": 257038,
+      "extracted": 1948399
+    },
+    "themes-041.tar.gz": {
+      "compressed": 7984,
+      "extracted": 46871
+    },
+    "themes-042.tar.gz": {
+      "compressed": 7942,
+      "extracted": 59411
+    },
+    "themes-043.tar.gz": {
+      "compressed": 257106,
+      "extracted": 1942327
+    },
+    "themes-044.tar.gz": {
+      "compressed": 7909,
+      "extracted": 46473
+    },
+    "themes-045.tar.gz": {
+      "compressed": 7890,
+      "extracted": 59013
+    },
+    "themes-046.tar.gz": {
+      "compressed": 7960,
+      "extracted": 46871
+    },
+    "themes-047.tar.gz": {
+      "compressed": 7901,
+      "extracted": 59411
+    },
+    "themes-048.tar.gz": {
+      "compressed": 328229,
+      "extracted": 1673768
+    },
+    "themes-049.tar.gz": {
+      "compressed": 330773,
+      "extracted": 1685245
+    },
+    "themes-050.tar.gz": {
+      "compressed": 328608,
+      "extracted": 1674832
+    },
+    "themes-051.tar.gz": {
+      "compressed": 249555,
+      "extracted": 1531497
+    },
+    "themes-052.tar.gz": {
+      "compressed": 249993,
+      "extracted": 1534986
+    },
+    "themes-053.tar.gz": {
+      "compressed": 5069,
+      "extracted": 24451
+    },
+    "themes-054.tar.gz": {
+      "compressed": 5056,
+      "extracted": 28364
+    },
+    "themes-055.tar.gz": {
+      "compressed": 248919,
+      "extracted": 1523047
+    },
+    "themes-056.tar.gz": {
+      "compressed": 5053,
+      "extracted": 24445
+    },
+    "themes-057.tar.gz": {
+      "compressed": 5019,
+      "extracted": 28358
+    },
+    "themes-058.tar.gz": {
+      "compressed": 5028,
+      "extracted": 24451
+    },
+    "themes-059.tar.gz": {
+      "compressed": 5031,
+      "extracted": 28364
+    },
+    "themes-060.tar.gz": {
+      "compressed": 322005,
+      "extracted": 1674213
+    },
+    "themes-061.tar.gz": {
+      "compressed": 320065,
+      "extracted": 1658785
+    },
+    "themes-062.tar.gz": {
+      "compressed": 6659,
+      "extracted": 37959
+    },
+    "themes-063.tar.gz": {
+      "compressed": 6622,
+      "extracted": 49802
+    },
+    "themes-064.tar.gz": {
+      "compressed": 319622,
+      "extracted": 1641377
+    },
+    "themes-065.tar.gz": {
+      "compressed": 6663,
+      "extracted": 37983
+    },
+    "themes-066.tar.gz": {
+      "compressed": 6639,
+      "extracted": 49826
+    },
+    "themes-067.tar.gz": {
+      "compressed": 6591,
+      "extracted": 37959
+    },
+    "themes-068.tar.gz": {
+      "compressed": 6633,
+      "extracted": 49802
+    },
+    "themes-069.tar.gz": {
+      "compressed": 405121,
+      "extracted": 2325846
+    },
+    "themes-070.tar.gz": {
+      "compressed": 7934,
+      "extracted": 14115
+    },
+    "themes-071.tar.gz": {
+      "compressed": 405412,
+      "extracted": 2323317
+    },
+    "themes-072.tar.gz": {
+      "compressed": 7957,
+      "extracted": 14115
+    },
+    "themes-073.tar.gz": {
+      "compressed": 8814,
+      "extracted": 14924
+    },
+    "themes-074.tar.gz": {
+      "compressed": 8798,
+      "extracted": 14924
+    },
+    "themes-075.tar.gz": {
+      "compressed": 404462,
+      "extracted": 2323427
+    },
+    "themes-076.tar.gz": {
+      "compressed": 8128,
+      "extracted": 14555
+    },
+    "themes-077.tar.gz": {
+      "compressed": 404578,
+      "extracted": 2320805
+    },
+    "themes-078.tar.gz": {
+      "compressed": 8142,
+      "extracted": 14555
+    },
+    "themes-079.tar.gz": {
+      "compressed": 9441,
+      "extracted": 16139
+    },
+    "themes-080.tar.gz": {
+      "compressed": 9480,
+      "extracted": 16139
+    },
+    "system-themes.tar.gz": {
+      "compressed": 328024,
+      "extracted": 2215268
+    },
+    "icons-000.tar.gz": {
+      "compressed": 5321268,
+      "extracted": 28106137
+    },
+    "icons-001.tar.gz": {
+      "compressed": 4845511,
+      "extracted": 28106139
+    },
+    "icons-002.tar.gz": {
+      "compressed": 4696654,
+      "extracted": 28273081
+    },
+    "icons-003.tar.gz": {
+      "compressed": 341349,
+      "extracted": 1247705
+    },
+    "icons-004.tar.gz": {
+      "compressed": 341351,
+      "extracted": 1247716
+    },
+    "icons-005.tar.gz": {
+      "compressed": 806080,
+      "extracted": 3043550
+    },
+    "icons-006.tar.gz": {
+      "compressed": 3290148,
+      "extracted": 15679535
+    },
+    "icons-007.tar.gz": {
+      "compressed": 3173956,
+      "extracted": 11319376
+    },
+    "icons-008.tar.gz": {
+      "compressed": 5977834,
+      "extracted": 25292595
+    },
+    "icons-009.tar.gz": {
+      "compressed": 341380,
+      "extracted": 1247721
+    },
+    "icons-010.tar.gz": {
+      "compressed": 806600,
+      "extracted": 3043555
+    },
+    "icons-011.tar.gz": {
+      "compressed": 3291179,
+      "extracted": 15679540
+    },
+    "icons-012.tar.gz": {
+      "compressed": 341387,
+      "extracted": 1247723
+    },
+    "icons-013.tar.gz": {
+      "compressed": 806843,
+      "extracted": 3043557
+    },
+    "icons-014.tar.gz": {
+      "compressed": 3293596,
+      "extracted": 15679542
+    },
+    "icons-015.tar.gz": {
+      "compressed": 11302238,
+      "extracted": 33300299
+    },
+    "icons-016.tar.gz": {
+      "compressed": 33359854,
+      "extracted": 112284955
+    },
+    "icons-017.tar.gz": {
+      "compressed": 135331,
+      "extracted": 776305
+    },
+    "icons-018.tar.gz": {
+      "compressed": 135348,
+      "extracted": 776304
+    },
+    "icons-019.tar.gz": {
+      "compressed": 135255,
+      "extracted": 776311
+    },
+    "icons-020.tar.gz": {
+      "compressed": 135255,
+      "extracted": 776309
+    },
+    "icons-021.tar.gz": {
+      "compressed": 135380,
+      "extracted": 776303
+    },
+    "icons-022.tar.gz": {
+      "compressed": 135382,
+      "extracted": 776311
+    },
+    "icons-023.tar.gz": {
+      "compressed": 1269295,
+      "extracted": 6561140
+    },
+    "icons-024.tar.gz": {
+      "compressed": 1454980,
+      "extracted": 7883727
+    },
+    "icons-025.tar.gz": {
+      "compressed": 4077142,
+      "extracted": 13381561
+    },
+    "icons-026.tar.gz": {
+      "compressed": 4047611,
+      "extracted": 13163517
+    },
+    "icons-027.tar.gz": {
+      "compressed": 1752427,
+      "extracted": 5508279
+    },
+    "icons-028.tar.gz": {
+      "compressed": 1373782,
+      "extracted": 5308696
+    },
+    "icons-029.tar.gz": {
+      "compressed": 1751564,
+      "extracted": 5508950
+    },
+    "icons-030.tar.gz": {
+      "compressed": 1373597,
+      "extracted": 5309353
+    },
+    "icons-031.tar.gz": {
+      "compressed": 7767488,
+      "extracted": 30861581
+    },
+    "icons-032.tar.gz": {
+      "compressed": 2885776,
+      "extracted": 9791438
+    },
+    "icons-033.tar.gz": {
+      "compressed": 808928,
+      "extracted": 3056525
+    },
+    "icons-034.tar.gz": {
+      "compressed": 1130315,
+      "extracted": 11842586
+    },
+    "icons-035.tar.gz": {
+      "compressed": 1140236,
+      "extracted": 11842487
+    },
+    "icons-036.tar.gz": {
+      "compressed": 1158819,
+      "extracted": 11842527
+    },
+    "icons-037.tar.gz": {
+      "compressed": 1172825,
+      "extracted": 11842515
+    },
+    "icons-038.tar.gz": {
+      "compressed": 1133475,
+      "extracted": 11842586
+    },
+    "icons-039.tar.gz": {
+      "compressed": 1132593,
+      "extracted": 11842536
+    },
+    "icons-040.tar.gz": {
+      "compressed": 1115321,
+      "extracted": 11842522
+    },
+    "icons-041.tar.gz": {
+      "compressed": 1117133,
+      "extracted": 11842506
+    },
+    "icons-042.tar.gz": {
+      "compressed": 1118785,
+      "extracted": 11842529
+    },
+    "icons-043.tar.gz": {
+      "compressed": 1124600,
+      "extracted": 11842504
+    },
+    "icons-044.tar.gz": {
+      "compressed": 1127051,
+      "extracted": 11842518
+    },
+    "icons-045.tar.gz": {
+      "compressed": 307,
+      "extracted": 81
+    },
+    "icons-046.tar.gz": {
+      "compressed": 311193,
+      "extracted": 313476
+    },
+    "system-icons.tar.gz": {
+      "compressed": 17532524,
+      "extracted": 64210510
+    },
+    "extensions.tar.gz": {
+      "compressed": 2482728,
+      "extracted": 8951770
+    },
+    "config.tar.gz": {
+      "compressed": 5426892,
+      "extracted": 5441687
+    },
+    "background-000.tar.gz": {
+      "compressed": 4401186,
+      "extracted": 4411974
+    },
+    "background-001.tar.gz": {
+      "compressed": 9733809,
+      "extracted": 9753348
+    },
+    "background-002.tar.gz": {
+      "compressed": 8297624,
+      "extracted": 8322734
+    },
+    "background-003.tar.gz": {
+      "compressed": 4689069,
+      "extracted": 4753754
+    },
+    "background-004.tar.gz": {
+      "compressed": 2932345,
+      "extracted": 2937012
+    },
+    "background-005.tar.gz": {
+      "compressed": 976722,
+      "extracted": 976307
+    },
+    "background-006.tar.gz": {
+      "compressed": 10163,
+      "extracted": 19347
+    },
+    "background-007.tar.gz": {
+      "compressed": 47295,
+      "extracted": 73783
+    },
+    "background-008.tar.gz": {
+      "compressed": 46231,
+      "extracted": 72763
+    },
+    "background-009.tar.gz": {
+      "compressed": 58727,
+      "extracted": 206515
+    },
+    "background-010.tar.gz": {
+      "compressed": 4525116,
+      "extracted": 4523430
+    },
+    "background-011.tar.gz": {
+      "compressed": 3907858,
+      "extracted": 3907301
+    },
+    "background-012.tar.gz": {
+      "compressed": 4013538,
+      "extracted": 4130779
+    },
+    "background-013.tar.gz": {
+      "compressed": 4158853,
+      "extracted": 4183664
+    },
+    "background-014.tar.gz": {
+      "compressed": 342704,
+      "extracted": 400878
+    },
+    "background-015.tar.gz": {
+      "compressed": 128092,
+      "extracted": 127710
+    },
+    "background-016.tar.gz": {
+      "compressed": 607413,
+      "extracted": 620268
+    },
+    "background-017.tar.gz": {
+      "compressed": 842192,
+      "extracted": 871039
+    },
+    "background-018.tar.gz": {
+      "compressed": 340440,
+      "extracted": 367533
+    },
+    "background-019.tar.gz": {
+      "compressed": 827438,
+      "extracted": 831618
+    },
+    "background-020.tar.gz": {
+      "compressed": 17394,
+      "extracted": 22134
+    },
+    "background-021.tar.gz": {
+      "compressed": 543765,
+      "extracted": 557629
+    },
+    "background-022.tar.gz": {
+      "compressed": 330907,
+      "extracted": 334354
+    },
+    "background-023.tar.gz": {
+      "compressed": 306521,
+      "extracted": 462798
+    },
+    "background-024.tar.gz": {
+      "compressed": 234927,
+      "extracted": 281893
+    },
+    "fonts.tar.gz": {
+      "compressed": 15740779,
+      "extracted": 22810832
+    },
+    "system.tar.gz": {
+      "compressed": 1473,
+      "extracted": 1489
+    }
+  },
+  "sizes": {
+    "compressed": 227071223,
+    "extracted": 779884554
+  },
+  "packages": [
+    [
+      "gnome-shell",
+      "1:51.1-1.1"
+    ],
+    [
+      "gnome-session",
+      "51.0-1.1"
+    ],
+    [
+      "gnome-settings-daemon",
+      "51.1-1.1"
+    ],
+    [
+      "gnome-control-center",
+      "51.2.1-1.1"
+    ],
+    [
+      "gnome-tweaks",
+      "49.0-2"
+    ],
+    [
+      "gnome-menus",
+      "3.38.1-1.1"
+    ],
+    [
+      "nautilus",
+      "51.2-1.1"
+    ],
+    [
+      "xdg-desktop-portal-gnome",
+      "51.0-2.1"
+    ],
+    [
+      "dconf",
+      "51.0-1.1"
+    ],
+    [
+      "glib2",
+      "2.90.2-1.1"
+    ],
+    [
+      "python",
+      "3.14.10-3"
+    ],
+    [
+      "fontconfig",
+      "2:2.18.4-1.1"
+    ],
+    [
+      "adwaita-icon-theme",
+      "51.0-1"
+    ],
+    [
+      "adwaita-fonts",
+      "51.0-2"
+    ],
+    [
+      "noto-fonts",
+      "1:2026.12.01-1"
+    ],
+    [
+      "noto-fonts-emoji",
+      "1:20260924-1"
+    ],
+    [
+      "libgtop",
+      "2.41.4-1.1"
+    ],
+    [
+      "lm_sensors",
+      "1:3.6.2-1.1"
+    ],
+    [
+      "libsoup3",
+      "3.8.1-1.1"
+    ],
+    [
+      "adw-gtk-theme",
+      "6.5-1"
+    ],
+    [
+      "breeze-icons",
+      "6.32.0-1.1"
+    ],
+    [
+      "ghostty",
+      "1.4.0-2.1"
+    ],
+    [
+      "fastfetch",
+      "2.72.0-1.1"
+    ]
+  ],
+  "optional_packages": [
+    [
+      "firefox",
+      "161.0.1-1.1"
+    ],
+    [
+      "helium-browser-bin",
+      "0.22.5.1-1"
+    ],
+    [
+      "discord",
+      "1:1.0.171-2"
+    ],
+    [
+      "steam",
+      "1.0.0.87-3"
+    ],
+    [
+      "dolphin",
+      "26.08.3-1.1"
+    ],
+    [
+      "vlc",
+      "3.0.24-4.1"
+    ],
+    [
+      "gnome-text-editor",
+      "51.0-2.1"
+    ],
+    [
+      "gnome-system-monitor",
+      "51.1-1.1"
+    ],
+    [
+      "gnome-calculator",
+      "51.1-1.1"
+    ],
+    [
+      "qt5ct",
+      "not installed"
+    ],
+    [
+      "qt6ct",
+      "0.11-10.1"
+    ],
+    [
+      "flatpak",
+      "1:1.18.6-1.1"
+    ]
+  ],
+  "flatpaks": [
+    {
+      "application": "io.github.Geocld.XStreamingDesktop",
+      "version": "1.10.3",
+      "branch": "stable",
+      "origin": "flathub",
+      "installation": "system"
+    },
+    {
+      "application": "io.github.granafilo.ThemeManager",
+      "version": "1.5.4",
+      "branch": "stable",
+      "origin": "thememanager-origin",
+      "installation": "system"
+    }
+  ],
+  "flatpak_remotes": [
+    "flathub\thttps://dl.flathub.org/repo/"
+  ],
+  "flatpak_overrides": "[Context]\nfilesystems=xdg-config/gtk-4.0:ro;xdg-config/gtk-3.0:ro;xdg-data/themes:ro;xdg-data/icons:ro;~/.local/share/themes:ro;~/.local/share/icons:ro;~/.themes:ro;~/.icons:ro;\n\n[Environment]\nGTK_THEME=Catppuccin-Macchiato-Mauve-Dark",
+  "user_services": {
+    "units": [
+      {
+        "name": "app-ghostty-surface-transient-12538.scope",
+        "state": "transient",
+        "path": null
+      },
+      {
+        "name": "app-ghostty-surface-transient-4624.scope",
+        "state": "transient",
+        "path": null
+      },
+      {
+        "name": "app-ghostty-surface-transient-6443.scope",
+        "state": "transient",
+        "path": null
+      },
+      {
+        "name": "app-gnome-firefox-98347.scope",
+        "state": "transient",
+        "path": null
+      },
+      {
+        "name": "app-gnome-limine\\x2dsnapper\\x2dnotify-1592.scope",
+        "state": "transient",
+        "path": null
+      },
+      {
+        "name": "app-gnome-steam-1583.scope",
+        "state": "transient",
+        "path": null
+      },
+      {
+        "name": "app-com.mitchellh.ghostty.service",
+        "state": "disabled",
+        "path": null
+      },
+      {
+        "name": "app-geoclue\\x2ddemo\\x2dagent@autostart.service",
+        "state": "generated",
+        "path": null
+      },
+      {
+        "name": "app-gnome\\x2dkeyring\\x2dpkcs11@autostart.service",
+        "state": "generated",
+        "path": null
+      },
+      {
+        "name": "app-gnome\\x2dkeyring\\x2dsecrets@autostart.service",
+        "state": "generated",
+        "path": null
+      },
+      {
+        "name": "app-limine\\x2drestore\\x2dnotify@autostart.service",
+        "state": "generated",
+        "path": null
+      },
+      {
+        "name": "app-limine\\x2dsnapper\\x2dnotify@autostart.service",
+        "state": "generated",
+        "path": null
+      },
+      {
+        "name": "app-steam@autostart.service",
+        "state": "generated",
+        "path": null
+      },
+      {
+        "name": "at-spi-dbus-bus.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "colord-session.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "dbus-:1.13-org.a11y.atspi.Registry@0.service",
+        "state": "transient",
+        "path": null
+      },
+      {
+        "name": "dbus-:1.2-org.freedesktop.portal.IBus@0.service",
+        "state": "transient",
+        "path": null
+      },
+      {
+        "name": "dbus-:1.2-org.gnome.ScreenSaver@0.service",
+        "state": "transient",
+        "path": null
+      },
+      {
+        "name": "dbus-:1.2-org.gnome.Shell.Notifications@0.service",
+        "state": "transient",
+        "path": null
+      },
+      {
+        "name": "dbus-broker.service",
+        "state": "disabled",
+        "path": null
+      },
+      {
+        "name": "dbus-org.bluez.obex.service",
+        "state": "alias",
+        "path": null
+      },
+      {
+        "name": "dbus-org.freedesktop.import1.service",
+        "state": "alias",
+        "path": null
+      },
+      {
+        "name": "dbus-org.freedesktop.machine1.service",
+        "state": "alias",
+        "path": null
+      },
+      {
+        "name": "dbus-org.freedesktop.portable1.service",
+        "state": "alias",
+        "path": null
+      },
+      {
+        "name": "dbus.service",
+        "state": "alias",
+        "path": null
+      },
+      {
+        "name": "dconf.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "dirmngr.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "filter-chain.service",
+        "state": "disabled",
+        "path": null
+      },
+      {
+        "name": "flatpak-oci-authenticator.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "flatpak-portal.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "flatpak-session-helper.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "fluidsynth.service",
+        "state": "disabled",
+        "path": null
+      },
+      {
+        "name": "fumon.service",
+        "state": "disabled",
+        "path": null
+      },
+      {
+        "name": "gcr-ssh-agent.service",
+        "state": "disabled",
+        "path": null
+      },
+      {
+        "name": "glib-pacrunner.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "gnome-keyring-daemon.service",
+        "state": "disabled",
+        "path": null
+      },
+      {
+        "name": "gnome-session-manager@.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "gnome-session-monitor.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "gnome-session-restart-dbus.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "gnome-session-signal-init.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "gpg-agent.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "gssuserproxy.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "gvfs-daemon.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "gvfs-metadata.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "gvfs-udisks2-volume-monitor.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "idcooling-sensors.service",
+        "state": "static",
+        "path": "/home/sam/.config/systemd/user/idcooling-sensors.service"
+      },
+      {
+        "name": "jack@.service",
+        "state": "disabled",
+        "path": null
+      },
+      {
+        "name": "kde-baloo-idle-monitor.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "kde-baloo.service",
+        "state": "disabled",
+        "path": null
+      },
+      {
+        "name": "keyboxd.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "localsearch-3.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "localsearch-control-3.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "localsearch-writeback-3.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "lumi.service",
+        "state": "enabled",
+        "path": null
+      },
+      {
+        "name": "mpris-proxy.service",
+        "state": "disabled",
+        "path": null
+      },
+      {
+        "name": "obex.service",
+        "state": "disabled",
+        "path": null
+      },
+      {
+        "name": "org.freedesktop.IBus.session.generic.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "org.freedesktop.IBus.session.GNOME.service",
+        "state": "disabled",
+        "path": null
+      },
+      {
+        "name": "org.gnome.SettingsDaemon.A11ySettings.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "org.gnome.SettingsDaemon.Color.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "org.gnome.SettingsDaemon.Datetime.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "org.gnome.SettingsDaemon.Housekeeping.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "org.gnome.SettingsDaemon.Keyboard.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "org.gnome.SettingsDaemon.MediaKeys.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "org.gnome.SettingsDaemon.Power.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "org.gnome.SettingsDaemon.PrintNotifications.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "org.gnome.SettingsDaemon.Rfkill.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "org.gnome.SettingsDaemon.ScreensaverProxy.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "org.gnome.SettingsDaemon.Sharing.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "org.gnome.SettingsDaemon.Smartcard.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "org.gnome.SettingsDaemon.Sound.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "org.gnome.SettingsDaemon.UsbProtection.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "org.gnome.SettingsDaemon.Wwan.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "org.gnome.SettingsDaemon.XSettings.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "org.gnome.Shell-disable-extensions.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "org.gnome.Shell@.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "p11-kit-server.service",
+        "state": "disabled",
+        "path": null
+      },
+      {
+        "name": "pipewire-pulse.service",
+        "state": "disabled",
+        "path": null
+      },
+      {
+        "name": "pipewire-session-manager.service",
+        "state": "alias",
+        "path": null
+      },
+      {
+        "name": "pipewire.service",
+        "state": "disabled",
+        "path": null
+      },
+      {
+        "name": "plasma-dolphin.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "ssh-agent.service",
+        "state": "indirect",
+        "path": null
+      },
+      {
+        "name": "systemd-ask-password@.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "systemd-exit.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "systemd-importd.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "systemd-journalctl@.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "systemd-machined.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "systemd-nspawn@.service",
+        "state": "disabled",
+        "path": null
+      },
+      {
+        "name": "systemd-portabled.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "systemd-storage-fs@.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "systemd-tmpfiles-clean.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "systemd-tmpfiles-setup.service",
+        "state": "disabled",
+        "path": null
+      },
+      {
+        "name": "systemd-vmspawn@.service",
+        "state": "disabled",
+        "path": null
+      },
+      {
+        "name": "tinysparql-xdg-portal-3.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "user-dirs-update-gtk.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "warp-taskbar.service",
+        "state": "enabled",
+        "path": null
+      },
+      {
+        "name": "wayland-session-bindpid@.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "wayland-session-waitenv.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "wayland-wm-app-daemon.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "wayland-wm-env@.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "wayland-wm@.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "wireplumber.service",
+        "state": "enabled",
+        "path": null
+      },
+      {
+        "name": "wireplumber@.service",
+        "state": "disabled",
+        "path": null
+      },
+      {
+        "name": "xdg-desktop-portal-gnome.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "xdg-desktop-portal-gtk.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "xdg-desktop-portal-hyprland.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "xdg-desktop-portal-rewrite-launchers.service",
+        "state": "disabled",
+        "path": null
+      },
+      {
+        "name": "xdg-desktop-portal.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "xdg-document-portal.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "xdg-permission-store.service",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "xdg-user-dirs.service",
+        "state": "enabled",
+        "path": null
+      },
+      {
+        "name": "app-graphical.slice",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "app.slice",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "background-graphical.slice",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "background.slice",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "machine.slice",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "session-graphical.slice",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "session.slice",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "dbus.socket",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "dirmngr.socket",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "gcr-ssh-agent.socket",
+        "state": "disabled",
+        "path": null
+      },
+      {
+        "name": "gnome-keyring-daemon.socket",
+        "state": "enabled",
+        "path": null
+      },
+      {
+        "name": "gpg-agent-browser.socket",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "gpg-agent-extra.socket",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "gpg-agent-ssh.socket",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "gpg-agent.socket",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "gssuserproxy.socket",
+        "state": "disabled",
+        "path": null
+      },
+      {
+        "name": "keyboxd.socket",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "p11-kit-server.socket",
+        "state": "enabled",
+        "path": null
+      },
+      {
+        "name": "pipewire-pulse.socket",
+        "state": "enabled",
+        "path": null
+      },
+      {
+        "name": "pipewire.socket",
+        "state": "enabled",
+        "path": null
+      },
+      {
+        "name": "ssh-agent.socket",
+        "state": "disabled",
+        "path": null
+      },
+      {
+        "name": "systemd-ask-password.socket",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "systemd-importd.socket",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "systemd-journalctl.socket",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "systemd-machined.socket",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "systemd-storage-fs.socket",
+        "state": "disabled",
+        "path": null
+      },
+      {
+        "name": "basic.target",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "bluetooth.target",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "capsule@.target",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "default.target",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "exit.target",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "gnome-session-basic-services.target",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "gnome-session-initialized.target",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "gnome-session-manager.target",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "gnome-session-pre.target",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "gnome-session-services.target",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "gnome-session-shutdown.target",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "gnome-session-x11-services-ready.target",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "gnome-session-x11-services.target",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "gnome-session.target",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "gnome-session@.target",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "graphical-session-pre.target",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "graphical-session.target",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "hyprland-session.target",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "machines.target",
+        "state": "disabled",
+        "path": null
+      },
+      {
+        "name": "org.gnome.SettingsDaemon.A11ySettings.target",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "org.gnome.SettingsDaemon.Color.target",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "org.gnome.SettingsDaemon.Datetime.target",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "org.gnome.SettingsDaemon.Housekeeping.target",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "org.gnome.SettingsDaemon.Keyboard.target",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "org.gnome.SettingsDaemon.MediaKeys.target",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "org.gnome.SettingsDaemon.Power.target",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "org.gnome.SettingsDaemon.PrintNotifications.target",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "org.gnome.SettingsDaemon.Rfkill.target",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "org.gnome.SettingsDaemon.ScreensaverProxy.target",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "org.gnome.SettingsDaemon.Sharing.target",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "org.gnome.SettingsDaemon.Smartcard.target",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "org.gnome.SettingsDaemon.Sound.target",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "org.gnome.SettingsDaemon.UsbProtection.target",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "org.gnome.SettingsDaemon.Wwan.target",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "org.gnome.SettingsDaemon.XSettings.target",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "paths.target",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "printer.target",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "shutdown.target",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "smartcard.target",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "sockets.target",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "sound.target",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "timers.target",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "wayland-session-envelope@.target",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "wayland-session-pre@.target",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "wayland-session-shutdown.target",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "wayland-session-xdg-autostart@.target",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "wayland-session@.target",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "xdg-desktop-autostart.target",
+        "state": "static",
+        "path": null
+      },
+      {
+        "name": "systemd-tmpfiles-clean.timer",
+        "state": "disabled",
+        "path": null
+      }
+    ],
+    "custom": [
+      {
+        "path": "/home/sam/.config/systemd/user/default.target.wants/lumi.service",
+        "unit": "lumi.service",
+        "target": "/usr/lib/systemd/user/lumi.service"
+      },
+      {
+        "path": "/home/sam/.config/systemd/user/idcooling-sensors.service",
+        "unit": "idcooling-sensors.service",
+        "target": null
+      }
+    ]
+  },
+  "system": {
+    "os_release": {
+      "NAME": "\"CachyOS Linux\"",
+      "PRETTY_NAME": "\"CachyOS\"",
+      "ID": "cachyos",
+      "ID_LIKE": "arch",
+      "BUILD_ID": "rolling",
+      "ANSI_COLOR": "\"38;2;23;147;209\"",
+      "HOME_URL": "\"https://cachyos.org/\"",
+      "DOCUMENTATION_URL": "\"https://wiki.cachyos.org/\"",
+      "SUPPORT_URL": "\"https://discuss.cachyos.org/\"",
+      "BUG_REPORT_URL": "\"https://github.com/cachyos\"",
+      "PRIVACY_POLICY_URL": "\"https://terms.archlinux.org/docs/privacy-policy/\"",
+      "LOGO": "cachyos"
+    },
+    "kernel": "7.3.6-3-cachyos",
+    "session_type": "wayland",
+    "desktop": "GNOME",
+    "timezone": "America/Los_Angeles",
+    "power_profile": "balanced",
+    "gdm_custom_conf": "# GDM configuration storage\n\n[daemon]\n# AutomaticLoginEnable not restored automatically\n# AutomaticLogin not restored automatically\n\n[security]\n\n[debug]\n# Uncomment the line below to turn on debugging\n#Enable=true\n",
+    "gschema_overrides": [
+      {
+        "path": "/usr/share/glib-2.0/schemas/00_org.gnome.shell.gschema.override",
+        "content": "[org.gnome.mutter:GNOME]\nattach-modal-dialogs=true\nedge-tiling=true\ndynamic-workspaces=true\nworkspaces-only-on-primary=true\nfocus-change-on-pointer-rest=true\n"
+      },
+      {
+        "path": "/usr/share/glib-2.0/schemas/30_org.archlinux.gdm.gschema.override",
+        "content": "[org.gnome.login-screen]\nenable-smartcard-authentication=false\nlogo='/usr/share/pixmaps/archlinux-logo-text-dark.svg'\n"
+      },
+      {
+        "path": "/usr/share/glib-2.0/schemas/zz_cachyos.org.gnome.login-screen.gschema.override",
+        "content": "[org.gnome.login-screen]\nlogo='/usr/share/icons/cachyos.svg'\n"
+      }
+    ],
+    "xdg_autostart": [
+      "at-spi-dbus-bus.desktop",
+      "baloo_file.desktop",
+      "geoclue-demo-agent.desktop",
+      "gnome-keyring-pkcs11.desktop",
+      "gnome-keyring-secrets.desktop",
+      "limine-restore-notify.desktop",
+      "limine-snapper-notify.desktop",
+      "localsearch-3.desktop",
+      "user-dirs-update-gtk.desktop",
+      "xdg-user-dirs.desktop",
+      "Alacritty.desktop",
+      "assistant.desktop",
+      "bluetooth-sendto.desktop",
+      "brave-browser.desktop",
+      "btop.desktop",
+      "btrfs-assistant.desktop",
+      "cachyos-hello.desktop",
+      "cachyos-pi.desktop",
+      "cartes-geo-handler.desktop",
+      "chromium.desktop",
+      "code-oss-url-handler.desktop",
+      "code-oss.desktop",
+      "code-url-handler.desktop",
+      "com.cloudflare.WarpTaskbar.desktop",
+      "com.cloudflare.warp.desktop",
+      "com.interversehq.qView.desktop",
+      "com.mitchellh.ghostty.desktop",
+      "com.shellyorg.shelly-notifications.desktop",
+      "com.shellyorg.shelly.desktop",
+      "designer.desktop",
+      "dev.lemmy.swash.desktop",
+      "dev.noctalia.Noctalia.Annotator.desktop",
+      "dev.noctalia.Noctalia.desktop",
+      "discord.desktop",
+      "firefox.desktop",
+      "furmark.desktop",
+      "gcm-import.desktop",
+      "gcm-picker.desktop",
+      "gcr-prompter.desktop",
+      "gcr-viewer.desktop",
+      "geoclue-demo-agent.desktop",
+      "geoclue-where-am-i.desktop",
+      "gnome-about-panel.desktop",
+      "gnome-applications-panel.desktop",
+      "gnome-background-panel.desktop",
+      "gnome-bluetooth-panel.desktop",
+      "gnome-color-panel.desktop",
+      "gnome-datetime-panel.desktop",
+      "gnome-display-panel.desktop",
+      "gnome-keyboard-panel.desktop",
+      "gnome-mouse-panel.desktop",
+      "gnome-multitasking-panel.desktop",
+      "gnome-network-panel.desktop",
+      "gnome-notifications-panel.desktop",
+      "gnome-online-accounts-panel.desktop",
+      "gnome-power-panel.desktop",
+      "gnome-printers-panel.desktop",
+      "gnome-privacy-panel.desktop",
+      "gnome-region-panel.desktop",
+      "gnome-search-panel.desktop",
+      "gnome-sharing-panel.desktop",
+      "gnome-sound-panel.desktop",
+      "gnome-system-monitor-kde.desktop",
+      "gnome-system-panel.desktop",
+      "gnome-universal-access-panel.desktop",
+      "gnome-users-panel.desktop",
+      "gnome-wacom-panel.desktop",
+      "gnome-wellbeing-panel.desktop",
+      "gnome-wifi-panel.desktop",
+      "gnome-wwan-panel.desktop",
+      "google-maps-geo-handler.desktop",
+      "greenlight-desktop.desktop",
+      "hardinfo2.desktop",
+      "helium.desktop",
+      "io.github.ilya_zlobintsev.LACT.desktop",
+      "io.github.thetumultuousunicornofdarkness.cpu-x.desktop",
+      "kcm_filetypes.desktop",
+      "kcm_netpref.desktop",
+      "kcm_proxy.desktop",
+      "kcm_trash.desktop",
+      "kcm_webshortcuts.desktop",
+      "kdiskmark.desktop",
+      "kitty-open.desktop",
+      "kitty.desktop",
+      "ktelnetservice6.desktop",
+      "librewolf.desktop",
+      "limine-snapper-restore.desktop",
+      "linguist.desktop",
+      "lstopo.desktop",
+      "lumi.desktop",
+      "micro.desktop",
+      "nautilus-autorun-software.desktop",
+      "net.lutris.Lutris.desktop",
+      "net.lutris.Lutris1.desktop",
+      "nvidia-settings.desktop",
+      "nvtop.desktop",
+      "nwg-look.desktop",
+      "occt.desktop",
+      "openstreetmap-geo-handler.desktop",
+      "org.cachyos.KernelManager.desktop",
+      "org.cachyos.scx-manager.desktop",
+      "org.freecad.FreeCAD.desktop",
+      "org.freedesktop.IBus.Panel.Emojier.desktop",
+      "org.freedesktop.IBus.Panel.Extension.Gtk3.desktop",
+      "org.freedesktop.IBus.Panel.Wayland.Gtk3.desktop",
+      "org.freedesktop.IBus.Setup.desktop",
+      "org.freedesktop.Xwayland.desktop",
+      "org.gnome.BrowserConnector.desktop",
+      "org.gnome.Calculator.desktop",
+      "org.gnome.ColorProfileViewer.desktop",
+      "org.gnome.Loupe.desktop",
+      "org.gnome.Meld.desktop",
+      "org.gnome.Mutter.Mdk.desktop",
+      "org.gnome.Nautilus.desktop",
+      "org.gnome.OnlineAccounts.OAuth2.desktop",
+      "org.gnome.Settings.desktop",
+      "org.gnome.Shell.CalendarServer.desktop",
+      "org.gnome.Shell.Extensions.desktop",
+      "org.gnome.Shell.PortalHelper.desktop",
+      "org.gnome.SystemMonitor.desktop",
+      "org.gnome.Tecla.desktop",
+      "org.gnome.TextEditor.desktop",
+      "org.gnome.Zenity.desktop",
+      "org.gnome.goa-daemon.desktop",
+      "org.gnome.tweaks.desktop",
+      "org.gnupg.pinentry-qt.desktop",
+      "org.kde.dolphin.desktop",
+      "org.kde.keditfiletype.desktop",
+      "org.kde.kiod6.desktop",
+      "org.kde.knewstuff-dialog6.desktop",
+      "org.kde.ksecretd.desktop",
+      "org.kde.kwalletd.desktop",
+      "org.kde.plasma.settings.open.desktop",
+      "org.openrgb.OpenRGB.desktop",
+      "org.pulseaudio.pavucontrol.desktop",
+      "qdbusviewer.desktop",
+      "qt6ct.desktop",
+      "qv4l2.desktop",
+      "qvidcap.desktop",
+      "steam.desktop",
+      "user-dirs-update-gtk.desktop",
+      "uuctl.desktop",
+      "vim.desktop",
+      "vlc-openbd.desktop",
+      "vlc-opencda.desktop",
+      "vlc-opendvd.desktop",
+      "vlc-openvcd.desktop",
+      "vlc.desktop",
+      "wheelmap-geo-handler.desktop",
+      "wine.desktop",
+      "winetricks.desktop",
+      "xdg-desktop-portal-gnome.desktop",
+      "xdg-desktop-portal-gtk.desktop"
+    ],
+    "foreign_packages": [
+      "furmark",
+      "greenlight-bin",
+      "lumi"
+    ],
+    "system_archive_paths": [
+      {
+        "source": "/usr/share/glib-2.0/schemas",
+        "target": "etc/glib-2.0/schemas",
+        "pattern": "*.gschema.override"
+      },
+      {
+        "source": "/etc/glib-2.0/schemas",
+        "target": "etc/glib-2.0/schemas",
+        "pattern": "*.gschema.override"
+      },
+      {
+        "source": "/etc/environment.d",
+        "target": "etc/environment.d",
+        "pattern": "*"
+      },
+      {
+        "source": "/etc/dconf/db/gdm.d",
+        "target": "etc/dconf/db/gdm.d",
+        "pattern": "*"
+      },
+      {
+        "source": "/etc/gtk-3.0",
+        "target": "etc/gtk-3.0",
+        "pattern": "*"
+      },
+      {
+        "source": "/etc/gtk-4.0",
+        "target": "etc/gtk-4.0",
+        "pattern": "*"
+      },
+      {
+        "source": "/etc/fonts",
+        "target": "etc/fonts",
+        "pattern": "local.conf"
+      },
+      {
+        "source": "/etc/gdm/custom.conf",
+        "target": "etc/gdm/custom.conf",
+        "pattern": null
+      },
+      {
+        "source": "/etc/environment",
+        "target": "etc/environment",
+        "pattern": null
+      },
+      {
+        "source": "/etc/dconf/profile/gdm",
+        "target": "etc/dconf/profile/gdm",
+        "pattern": null
+      }
+    ]
+  },
+  "desktop_entries": [
+    {
+      "path": "/home/sam/.local/share/applications/Age of Empires II (2013).desktop",
+      "name": "Age of Empires II (2013)",
+      "exec": "steam steam://rungameid/221380",
+      "try_exec": "",
+      "icon": "steam_icon_221380",
+      "missing_exec": false,
+      "missing_icon": false
+    },
+    {
+      "path": "/home/sam/.local/share/applications/Dota 2.desktop",
+      "name": "Dota 2",
+      "exec": "steam steam://rungameid/570",
+      "try_exec": "",
+      "icon": "steam_icon_570",
+      "missing_exec": false,
+      "missing_icon": false
+    },
+    {
+      "path": "/home/sam/.local/share/applications/Grand Theft Auto IV The Complete Edition.desktop",
+      "name": "Grand Theft Auto IV: The Complete Edition",
+      "exec": "steam steam://rungameid/12210",
+      "try_exec": "",
+      "icon": "steam_icon_12210",
+      "missing_exec": false,
+      "missing_icon": false
+    },
+    {
+      "path": "/home/sam/.local/share/applications/Grand Theft Auto San Andreas.desktop",
+      "name": "Grand Theft Auto: San Andreas",
+      "exec": "steam steam://rungameid/12120",
+      "try_exec": "",
+      "icon": "steam_icon_12120",
+      "missing_exec": false,
+      "missing_icon": false
+    },
+    {
+      "path": "/home/sam/.local/share/applications/Grand Theft Auto V Enhanced.desktop",
+      "name": "Grand Theft Auto V Enhanced",
+      "exec": "steam steam://rungameid/3240220",
+      "try_exec": "",
+      "icon": "steam_icon_3240220",
+      "missing_exec": false,
+      "missing_icon": false
+    },
+    {
+      "path": "/home/sam/.local/share/applications/wine-extension-chm.desktop",
+      "name": "hh",
+      "exec": "env \"WINEPREFIX=/home/sam/.wine-idcooling\" wine start /ProgIDOpen \"chm.file\" %f",
+      "try_exec": "",
+      "icon": "D15F_hh.0",
+      "missing_exec": false,
+      "missing_icon": false
+    },
+    {
+      "path": "/home/sam/.local/share/applications/wine-extension-crt.desktop",
+      "name": "rundll32",
+      "exec": "env \"WINEPREFIX=/home/sam/.wine-idcooling\" wine start /ProgIDOpen \"CERFile\" %f",
+      "try_exec": "",
+      "icon": "5742_rundll32.0",
+      "missing_exec": false,
+      "missing_icon": false
+    },
+    {
+      "path": "/home/sam/.local/share/applications/wine-extension-hlp.desktop",
+      "name": "winhlp32",
+      "exec": "env \"WINEPREFIX=/home/sam/.wine-idcooling\" wine start /ProgIDOpen \"hlpfile\" %f",
+      "try_exec": "",
+      "icon": "C06E_winhlp32.0",
+      "missing_exec": false,
+      "missing_icon": false
+    },
+    {
+      "path": "/home/sam/.local/share/applications/wine-extension-msp.desktop",
+      "name": "Wine Installer",
+      "exec": "env \"WINEPREFIX=/home/sam/.wine-idcooling\" wine start /ProgIDOpen \"Msi.Patch\" %f",
+      "try_exec": "",
+      "icon": "D23E_msiexec.0",
+      "missing_exec": false,
+      "missing_icon": false
+    },
+    {
+      "path": "/home/sam/.local/share/applications/wine-extension-reg.desktop",
+      "name": "A Wine application",
+      "exec": "env \"WINEPREFIX=/home/sam/.wine-idcooling\" wine start /ProgIDOpen \"regfile\" %f",
+      "try_exec": "",
+      "icon": "",
+      "missing_exec": false,
+      "missing_icon": false
+    },
+    {
+      "path": "/home/sam/.local/share/applications/wine-extension-vbs.desktop",
+      "name": "wscript",
+      "exec": "env \"WINEPREFIX=/home/sam/.wine-idcooling\" wine start /ProgIDOpen \"VBSFile\" %f",
+      "try_exec": "",
+      "icon": "2905_wscript.0",
+      "missing_exec": false,
+      "missing_icon": false
+    }
+  ],
+  "autostart_entries": [
+    {
+      "path": "/home/sam/.config/autostart/steam.desktop",
+      "name": "Steam",
+      "exec": "/usr/bin/steam %U",
+      "try_exec": "",
+      "icon": "steam",
+      "missing_exec": false,
+      "missing_icon": false
+    }
+  ],
+  "known_omissions": [
+    "Browser cookies, passwords, tokens, keyrings, SSH/GPG keys, Wi-Fi/VPN credentials, shell history, and application data are not captured.",
+    "Installed games and personal documents/photographs are not captured; Steam launcher metadata is included.",
+    "System packages are installed from configured repositories at current versions; exact source package versions may not be reproducible.",
+    "GDM automatic login and authentication policy are not re-enabled by restoration.",
+    "Extension updates may replace generated schema-default overrides; rerun the installer after updating extensions.",
+    "Relocatable GSettings schemas cannot have per-instance schema defaults; their values are preserved in dconf only.",
+    "Flatpak sandbox access is validated from host-visible paths only when a real Flatpak sandbox test is unavailable.",
+    "Symlinks pointing outside the home directory are not bundled; service enablement links may need recreation."
+  ],
+  "extension_default_limitations": [
+    "GSettings schema overrides apply schema-wide defaults, not per-instance defaults for relocatable schemas.",
+    "Extensions that implement a custom reset action instead of GSettings reset may not honor the generated defaults."
+  ]
+}

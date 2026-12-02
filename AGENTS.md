@@ -2,7 +2,7 @@
 
 ## Overview
 
-Cross-platform dotfiles — macOS (AeroSpace/OmniWM/SketchyBar) and Linux (Hyprland/Waybar/Rofi). The aesthetic is **Catppuccin Mocha / Rose Pine + JetBrains Mono Nerd Font + transparency/blur**. Linux configs are managed under `hyprland/`, `waybar/`, and `rofi/`.
+Cross-platform dotfiles — macOS (AeroSpace/OmniWM/SketchyBar) and Linux (Hyprland/Waybar/Rofi). The aesthetic is **Catppuccin Mocha / Rose Pine + JetBrains Mono Nerd Font + transparency/blur**. Linux configs are managed under `hyprland/`, `waybar/`, `rofi/`, and `gnome/`.
 
 **No shell rc files (`.zshrc`, `.bashrc`), no Git config, no editor configs live here.** This repo only manages the visual/WM layer.
 
@@ -198,17 +198,10 @@ In OmniWM `settings.toml`: RGB floats (e.g., accent border = `1.0, 0.37, 0.99` ~
 ## Installer Flow (`configure.sh`)
 
 1. Sources `scripts/lib.sh` (sets `DOTFILES` and `BACKUP_DIR` variables)
-2. Runs each component's `install.sh` in order:
-   - **aero space/install.sh** — installs AeroSpace via brew, symlinks `aerospace.toml`
-   - **jankyborders/install.sh** — installs `felixkratz/formulae/borders` via brew, symlinks `bordersrc`, starts brew service
-   - **ghostty/install.sh** — symlinks config to macOS/Linux path, links `ghostty-init`
-   - **fastfetch/install.sh** — copies JSONC (with logo placeholder substitution via `sed_i`), copies cat images, links `catfetch`, symlinks `assets/cats` to `~/Pictures/cats`
-   - **omniwm/install.sh** — symlinks `settings.toml` (macOS only, skips on other OS)
-   - **sketchybar/install.sh** — taps brew, installs sketchybar/lua/sf-symbols, installs SbarLua from GitHub, installs sketchybar-app-font, copies widget PNG icons, symlinks all sketchybar/ files (except install.sh), starts sketchybar service
-   - **hyprland/install.sh** — installs Hyprland + deps via pacman, symlinks all hypr configs and scripts
-   - **waybar/install.sh** — installs waybar, symlinks config and scripts
-   - **rofi/install.sh** — installs rofi, symlinks all rasi themes
-   - **nvim/install.sh** — installs neovim via brew/pacman, symlinks `init.lua`
+2. Runs a desktop-specific branch:
+   - **macOS**: Ghostty, fastfetch, OmniWM, SketchyBar, JankyBorders, Neovim, AeroSpace.
+   - **Linux + GNOME**: `gnome/install.sh` (which also runs the repo Ghostty/fastfetch installers in full mode), then Neovim. Does not install Hyprland/Waybar/Rofi.
+   - **Other Linux**: Ghostty, fastfetch, Hyprland, Waybar, Rofi, Neovim.
 3. Each sub-install.sh is idempotent (uses `link_file` with backup, `--force` installs)
 
 ---
@@ -226,6 +219,8 @@ In OmniWM `settings.toml`: RGB floats (e.g., accent border = `1.0, 0.37, 0.99` ~
 | OmniWM | `~/.config/omniwm/settings.toml` |
 | Waybar | `~/.config/waybar/` |
 | Rofi | `~/.config/rofi/` |
+| GNOME snapshot payload | `~/.local/share/themes/.gnome-restore-*` |
+| GNOME backups | `~/.dotfiles-backup-<timestamp>/gnome/` |
 | SketchyBar | `~/.config/sketchybar/` |
 | fastfetch | `~/.config/fastfetch/config.jsonc` |
 | Cat images | `~/.config/fastfetch/cats/` + `~/Pictures/cats/` (symlink) |
@@ -304,3 +299,16 @@ In OmniWM `settings.toml`: RGB floats (e.g., accent border = `1.0, 0.37, 0.99` ~
 3. Or run individual install.sh scripts: `./hyprland/install.sh`, `./waybar/install.sh`, `./rofi/install.sh`
 
 Each script is idempotent and backs up existing configs.
+
+## GNOME Snapshot (`gnome/`)
+
+- `install.sh` restores the captured CachyOS GNOME 51.1 desktop, standalone or sourced by `configure.sh` inside GNOME on Linux. Run it as the desktop user, then log out/in. Full mode runs the repo Ghostty/fastfetch installers, so those configs stay repo-managed; the snapshot copy is fallback.
+- Modes: full, `--appearance-only`, `--extensions-only`, `--settings-only`. Other flags: `--check`, `--dry-run`, `--no-packages`, `--skip-monitors`, `--with-apps`, `--with-flatpaks`, `--system-settings`, `--gdm`, `--allow-version-mismatch`.
+- `capture.py` is read-only and writes atomically to `manifest.json`, `settings.dconf`, `INVENTORY.md`, `optional-packages.txt`, `flatpaks.txt`, `SHA256SUMS`, and `assets/`. Use `--preview` first.
+- `snapshot.py` is shared stdlib-only code for dconf parsing, HOME tokens, checksums, archive validation/extraction, and inventory. `restore.py` validates, plans, prepares, and verifies; `rollback.sh` restores a run from its backup.
+- Preserve the actual captured Catppuccin Macchiato/Mauve appearance, even where it differs from other components. Do not replace it with the repo's Mocha defaults.
+- Keep archives portable: HOME-relative members and relative symlinks. Snapshot targets cover `.config/`, `.local/`, `.icons/`, and the ThemeManager `.var/app/io.github.granafilo.ThemeManager/` backup path only. Do not capture credentials, app data, browser profiles, or keyrings.
+- Settings use `@GNOME_HOME@`; restore rewrites it to the destination HOME. Fixed-schema extension defaults are generated. Relocatable schemas cannot have per-instance schema defaults, so their values live only in dconf.
+- Monitor hardware is detected from Mutter/monitors.xml. On mismatch or `--skip-monitors`, `monitors.xml` is skipped and Dash to Panel keys containing the captured `VENDOR-SERIAL` are filtered.
+- `install.sh --check` is read-only. `test_restore.py` must run full, appearance, extensions, settings, dry-run, rollback, and repeat tests in isolated HOMEs with private D-Bus/dconf; set all isolated env vars before launching `dbus-run-session` so activated services cannot touch the live desktop. Never run a live restore just to test a change.
+- Snapshot code/assets target GNOME 51.1; do not bypass version checks automatically. Flatpaks and optional apps are opt-in. GDM auto-login is never restored. See `gnome/README.md` for dependencies and hardware notes.

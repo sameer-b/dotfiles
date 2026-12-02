@@ -1,0 +1,13 @@
+# Applications installed with --with-apps. Extend or trim this list yourself.
+firefox
+helium-browser-bin
+discord
+steam
+dolphin
+vlc
+gnome-text-editor
+gnome-system-monitor
+gnome-calculator
+qt5ct
+qt6ct
+flatpak

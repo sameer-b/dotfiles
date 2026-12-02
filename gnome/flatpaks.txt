@@ -1,0 +1,3 @@
+# application	version	branch	origin	installation
+io.github.Geocld.XStreamingDesktop	1.10.3	stable	flathub	system
+io.github.granafilo.ThemeManager	1.5.4	stable	thememanager-origin	system

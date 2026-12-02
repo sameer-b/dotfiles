@@ -1,0 +1,24 @@
+# GNOME session, schema tools, core desktop, and terminal appearance.
+gnome-shell
+gnome-session
+gnome-settings-daemon
+gnome-control-center
+gnome-tweaks
+gnome-menus
+nautilus
+xdg-desktop-portal-gnome
+dconf
+glib2
+python
+fontconfig
+adwaita-icon-theme
+adwaita-fonts
+noto-fonts
+noto-fonts-emoji
+libgtop
+lm_sensors
+libsoup3
+adw-gtk-theme
+breeze-icons
+ghostty
+fastfetch
